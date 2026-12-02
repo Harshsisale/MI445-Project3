@@ -615,6 +615,11 @@ MonoBehaviour:
   cableColor: {r: 0.34901965, g: 0.81017685, b: 1, a: 1}
   sortingOrder: 10
   sortingLayerName: Player
+  emitLight: 1
+  lightColor: {r: 0.45, g: 0.35, b: 1, a: 1}
+  lightIntensity: 4
+  lightFalloffSize: 2
+  lightFalloffStrength: 0.5
 --- !u!1 &4118761345148236600
 GameObject:
   m_ObjectHideFlags: 0
