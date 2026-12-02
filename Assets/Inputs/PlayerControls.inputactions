@@ -75,6 +75,16 @@
                     "interactions": "",
                     "initialStateCheck": true,
                     "priority": 0
+                },
+                {
+                    "name": "DropCable",
+                    "type": "Button",
+                    "id": "6a509633-57f9-4a5a-a07a-070821a368dd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -306,6 +316,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Propel",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0a7c00bd-73e5-4082-8648-82509a770039",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "DropCable",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
