@@ -1,11 +1,12 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal;
 
 public class CableController : MonoBehaviour
 {
     [Header("Interaction")]
     [SerializeField] private float interactRange = 1.5f;
+    [SerializeField] private float cableGrabDistance = 0.5f;
     [SerializeField] private Transform cableOrigin;
 
     [Header("Cable Look")]
@@ -14,6 +15,13 @@ public class CableController : MonoBehaviour
     [SerializeField] private Color cableColor = new Color(0.45f, 0.35f, 1f, 1f);
     [SerializeField] private int sortingOrder = 10;
     [SerializeField] private string sortingLayerName = "Player";
+
+    [Header("Cable Light")]
+    [SerializeField] private bool emitLight = true;
+    [SerializeField] private Color lightColor = new Color(0.45f, 0.35f, 1f, 1f);
+    [SerializeField] private float lightIntensity = 1f;
+    [SerializeField] private float lightFalloffSize = 1.5f;
+    [SerializeField][Range(0f, 1f)] private float lightFalloffStrength = 0.5f;
 
     private class Segment
     {
@@ -26,6 +34,7 @@ public class CableController : MonoBehaviour
 
     private LightPost heldFromPost;
     private LineRenderer heldLine;
+    private Light2D heldLight;
     private Material runtimeMaterial;
 
     void Awake()
@@ -37,30 +46,32 @@ public class CableController : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame) TryConnect();
-        if (Keyboard.current.qKey.wasPressedThisFrame) DropHeldCable();
+        if (InputManager.interactPressed) TryConnect();
+        if (InputManager.dropCablePressed) HandleDrop();
         UpdateHeldLine();
     }
 
     private void TryConnect()
     {
-        LightPost nearest = FindNearestPost();
-        if (nearest == null) return;
-
         if (heldFromPost == null)
         {
-            StartHolding(nearest);
+            LightPost post = FindNearestPost(p => !HasOutgoing(p));
+            if (post != null) StartHolding(post);
         }
-        else if (nearest != heldFromPost)
+        else
         {
-            LockHeldCableTo(nearest);
+            LightPost post = FindNearestPost(p =>
+                p != heldFromPost &&
+                !HasIncoming(p) &&
+                !WouldCreateLoop(heldFromPost, p));
+            if (post != null) LockHeldCableTo(post);
         }
     }
 
     private void StartHolding(LightPost post)
     {
         heldFromPost = post;
-        heldLine = CreateLine();
+        heldLine = CreateLine(out heldLight);
         post.SetConnected(true);
     }
 
@@ -68,12 +79,34 @@ public class CableController : MonoBehaviour
     {
         heldLine.SetPosition(0, heldFromPost.AnchorPosition);
         heldLine.SetPosition(1, post.AnchorPosition);
+        UpdateLightShape(heldLight, heldFromPost.AnchorPosition, post.AnchorPosition);
 
         lockedSegments.Add(new Segment { a = heldFromPost, b = post, line = heldLine });
         post.SetConnected(true);
 
-        heldFromPost = post;
-        heldLine = CreateLine();
+        if (HasOutgoing(post))
+        {
+            heldFromPost = null;
+            heldLine = null;
+            heldLight = null;
+        }
+        else
+        {
+            heldFromPost = post;
+            heldLine = CreateLine(out heldLight);
+        }
+    }
+
+    private void HandleDrop()
+    {
+        Segment underPlayer = FindSegmentUnderPlayer();
+        if (underPlayer != null)
+        {
+            RemoveSegment(underPlayer);
+            return;
+        }
+
+        DropHeldCable();
     }
 
     private void DropHeldCable()
@@ -82,11 +115,50 @@ public class CableController : MonoBehaviour
 
         Destroy(heldLine.gameObject);
         heldLine = null;
+        heldLight = null;
 
         LightPost post = heldFromPost;
         heldFromPost = null;
 
-        if (!IsPostUsed(post)) post.SetConnected(false);
+        RefreshPostConnected(post);
+    }
+
+    private void RemoveSegment(Segment seg)
+    {
+        lockedSegments.Remove(seg);
+        Destroy(seg.line.gameObject);
+
+        RefreshPostConnected(seg.a);
+        RefreshPostConnected(seg.b);
+    }
+
+    private Segment FindSegmentUnderPlayer()
+    {
+        Segment best = null;
+        float bestDist = cableGrabDistance;
+        Vector2 playerPos = transform.position;
+
+        foreach (Segment s in lockedSegments)
+        {
+            float d = DistanceToSegment(playerPos, s.a.AnchorPosition, s.b.AnchorPosition);
+            if (d <= bestDist) { bestDist = d; best = s; }
+        }
+        return best;
+    }
+
+    private static float DistanceToSegment(Vector2 p, Vector2 a, Vector2 b)
+    {
+        Vector2 ab = b - a;
+        float lenSq = ab.sqrMagnitude;
+        if (lenSq < 0.0001f) return Vector2.Distance(p, a);
+
+        float t = Mathf.Clamp01(Vector2.Dot(p - a, ab) / lenSq);
+        return Vector2.Distance(p, a + ab * t);
+    }
+    private void RefreshPostConnected(LightPost post)
+    {
+        if (post == null) return;
+        post.SetConnected(IsPostUsed(post) || post == heldFromPost);
     }
 
     private bool IsPostUsed(LightPost post)
@@ -96,13 +168,49 @@ public class CableController : MonoBehaviour
         return false;
     }
 
-    private LightPost FindNearestPost()
+    private bool HasOutgoing(LightPost post)
+    {
+        foreach (Segment s in lockedSegments)
+            if (s.a == post) return true;
+        return false;
+    }
+
+    private bool HasIncoming(LightPost post)
+    {
+        foreach (Segment s in lockedSegments)
+            if (s.b == post) return true;
+        return false;
+    }
+
+    private LightPost GetNext(LightPost post)
+    {
+        foreach (Segment s in lockedSegments)
+            if (s.a == post) return s.b;
+        return null;
+    }
+
+    private bool WouldCreateLoop(LightPost from, LightPost to)
+    {
+        LightPost current = to;
+        int guard = lockedSegments.Count + 1;
+
+        while (current != null && guard-- > 0)
+        {
+            if (current == from) return true;
+            current = GetNext(current);
+        }
+        return false;
+    }
+
+    private LightPost FindNearestPost(System.Func<LightPost, bool> isEligible)
     {
         LightPost best = null;
         float bestDist = interactRange;
 
         foreach (LightPost post in LightPost.All)
         {
+            if (!isEligible(post)) continue;
+
             float d = Vector2.Distance(transform.position, post.AnchorPosition);
             if (d <= bestDist) { bestDist = d; best = post; }
         }
@@ -112,11 +220,16 @@ public class CableController : MonoBehaviour
     private void UpdateHeldLine()
     {
         if (heldLine == null) return;
-        heldLine.SetPosition(0, heldFromPost.AnchorPosition);
-        heldLine.SetPosition(1, cableOrigin.position);
+
+        Vector3 start = heldFromPost.AnchorPosition;
+        Vector3 end = cableOrigin.position;
+
+        heldLine.SetPosition(0, start);
+        heldLine.SetPosition(1, end);
+        UpdateLightShape(heldLight, start, end);
     }
 
-    private LineRenderer CreateLine()
+    private LineRenderer CreateLine(out Light2D light)
     {
         GameObject go = new GameObject("CableSegment");
         LineRenderer lr = go.AddComponent<LineRenderer>();
@@ -133,6 +246,38 @@ public class CableController : MonoBehaviour
         lr.sortingLayerName = sortingLayerName;
         lr.sortingOrder = sortingOrder;
 
+        light = emitLight ? CreateLight(go.transform) : null;
         return lr;
+    }
+
+    private Light2D CreateLight(Transform parent)
+    {
+        GameObject go = new GameObject("CableLight");
+        go.transform.SetParent(parent, false);
+
+        Light2D l = go.AddComponent<Light2D>();
+        l.lightType = Light2D.LightType.Freeform;
+        l.color = lightColor;
+        l.intensity = lightIntensity;
+        l.shapeLightFalloffSize = lightFalloffSize;
+        l.falloffIntensity = lightFalloffStrength;
+        return l;
+    }
+
+    private void UpdateLightShape(Light2D l, Vector3 a, Vector3 b)
+    {
+        if (l == null) return;
+
+        a.z = 0f;
+        b.z = 0f;
+
+        Vector3 dir = b - a;
+        if (dir.sqrMagnitude < 0.0001f) return;
+
+        dir.Normalize();
+        float half = Mathf.Max(cableWidth * 0.5f, 0.05f);
+        Vector3 n = new Vector3(-dir.y, dir.x, 0f) * half;
+
+        l.SetShapePath(new[] { a + n, b + n, b - n, a - n });
     }
 }

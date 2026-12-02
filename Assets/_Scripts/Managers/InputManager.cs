@@ -15,12 +15,14 @@ public class InputManager : MonoBehaviour
     public static bool propelHeld;
     public static bool dashPressed;
     public static bool interactPressed;
+    public static bool dropCablePressed;
 
     private InputAction moveAction;
     private InputAction boostAction;
     private InputAction propelAction;
     private InputAction dashAction;
     private InputAction interactAction;
+    private InputAction dropCableAction;
     private InputAction cursorPos;
     private InputAction aimAction;
 
@@ -39,7 +41,8 @@ public class InputManager : MonoBehaviour
         dashAction = playerInput.actions["Dash"];
 
         interactAction = playerInput.actions["Interact"];
-        
+        dropCableAction = playerInput.actions["DropCable"];
+
         cursorPos = playerInput.actions["Cursor"];
         aimAction = playerInput.actions["Aim"];
     }
@@ -55,6 +58,7 @@ public class InputManager : MonoBehaviour
         
         dashPressed = dashAction.WasPressedThisFrame();
         interactPressed = interactAction.WasPressedThisFrame();
+        dropCablePressed = dropCableAction != null && dropCableAction.WasPressedThisFrame();
 
         if (stickAim.sqrMagnitude > AimDeadzone * AimDeadzone) 
             usingGamepad = true;
