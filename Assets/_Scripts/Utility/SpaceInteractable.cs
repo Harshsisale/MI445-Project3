@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class SpaceInteractable : MonoBehaviour
 {
@@ -13,25 +14,29 @@ public class SpaceInteractable : MonoBehaviour
     [Header("Aura")]
     public GameObject aura;
     public float pulseSpeed = 3f;
-    public float pulseSize = 0.04f;
+    public float pulseSize = 5f;
     
-    private Vector3 originalAuraScale;
+    private Light2D auraLight;
+    private float originalAuraIntensity;
     private bool highlighted; 
     private void Awake()
     {
         if (aura != null)
         {
-            originalAuraScale = aura.transform.localScale;
+            auraLight = aura.GetComponentInChildren<Light2D>(true);
+            if (auraLight != null)
+                originalAuraIntensity = auraLight.intensity;
+
             aura.SetActive(false);
         }
     }
 
     private void Update()
     {
-        if (highlighted == true && aura != null)
+        if (highlighted == true && auraLight != null)
         {
             float pulse = 1f + Mathf.Sin(Time.time * pulseSpeed) * pulseSize; // Equation for the pulsing effect
-            aura.transform.localScale = originalAuraScale * pulse; // Apply the pulsing effect to the aura's scale
+            auraLight.intensity = Mathf.Max(0f, originalAuraIntensity * pulse);
         }
     }
 
@@ -64,8 +69,8 @@ public class SpaceInteractable : MonoBehaviour
         {
             aura.SetActive(value);
 
-            if (!value)
-                aura.transform.localScale = originalAuraScale;
+            if (!value && auraLight != null)
+                auraLight.intensity = originalAuraIntensity;
         }
     }
 
