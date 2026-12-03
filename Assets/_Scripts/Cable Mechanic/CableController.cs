@@ -23,6 +23,9 @@ public class CableController : MonoBehaviour
     [SerializeField] private float lightFalloffSize = 1.5f;
     [SerializeField][Range(0f, 1f)] private float lightFalloffStrength = 0.5f;
 
+    [SerializeField] private LayerMask obstacleLayers = ~0;
+    private readonly RaycastHit2D[] obstacleHits = new RaycastHit2D[16];
+
     private class Segment
     {
         public LightPost a;
@@ -60,7 +63,7 @@ public class CableController : MonoBehaviour
         }
         else
         {
-            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
             if (post != null) LockHeldCableTo(post);
         }
     }
@@ -211,6 +214,26 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    private bool HitsObstacle(Vector2 start, Vector2 end, LightPost ignoreA, LightPost ignoreB)
+    {
+        ContactFilter2D filter = new ContactFilter2D { useTriggers = false };
+        filter.SetLayerMask(obstacleLayers);
+
+        int count = Physics2D.Linecast(start, end, filter, obstacleHits);
+        for (int i = 0; i < count; i++)
+        {
+            Collider2D col = obstacleHits[i].collider;
+
+            if (col.transform.IsChildOf(transform)) continue;
+
+            LightPost post = col.GetComponentInParent<LightPost>();
+            if (post != null && (post == ignoreA || post == ignoreB)) continue;
+
+            return true;
+        }
+        return false;
+    }
+
     private static bool SegmentsIntersect(Vector2 p1, Vector2 p2, Vector2 p3, Vector2 p4)
     {
         float d1 = Cross(p4 - p3, p1 - p3);
@@ -244,7 +267,7 @@ public class CableController : MonoBehaviour
         Vector3 start = heldFromPost.AnchorPosition;
         Vector3 end = cableOrigin.position;
 
-        if (CrossesLockedCable(start, end, heldFromPost, null))
+        if (CrossesLockedCable(start, end, heldFromPost, null) || HitsObstacle(start, end, heldFromPost, null))
         {
             DropHeldCable();
             return;
