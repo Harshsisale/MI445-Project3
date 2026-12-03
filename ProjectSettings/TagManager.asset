@@ -41,11 +41,11 @@ TagManager:
   - name: Background
     uniqueID: 1715557479
     locked: 0
-  - name: Player
-    uniqueID: 897947069
-    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 897947069
     locked: 0
   - name: Foreground
     uniqueID: 3285373345
