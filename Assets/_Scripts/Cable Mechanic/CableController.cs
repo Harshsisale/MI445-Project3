@@ -60,10 +60,7 @@ public class CableController : MonoBehaviour
         }
         else
         {
-            LightPost post = FindNearestPost(p =>
-                p != heldFromPost &&
-                !HasIncoming(p) &&
-                !WouldCreateLoop(heldFromPost, p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
             if (post != null) LockHeldCableTo(post);
         }
     }
@@ -202,6 +199,29 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    private bool CrossesLockedCable(Vector2 start, Vector2 end, LightPost ignoreA, LightPost ignoreB)
+    {
+        foreach (Segment s in lockedSegments)
+        {
+            if (s.a == ignoreA || s.b == ignoreA || s.a == ignoreB || s.b == ignoreB) continue;
+
+            if (SegmentsIntersect(start, end, s.a.AnchorPosition, s.b.AnchorPosition))
+                return true;
+        }
+        return false;
+    }
+
+    private static bool SegmentsIntersect(Vector2 p1, Vector2 p2, Vector2 p3, Vector2 p4)
+    {
+        float d1 = Cross(p4 - p3, p1 - p3);
+        float d2 = Cross(p4 - p3, p2 - p3);
+        float d3 = Cross(p2 - p1, p3 - p1);
+        float d4 = Cross(p2 - p1, p4 - p1);
+        return d1 * d2 < 0f && d3 * d4 < 0f;
+    }
+
+    private static float Cross(Vector2 a, Vector2 b) => a.x * b.y - a.y * b.x;
+
     private LightPost FindNearestPost(System.Func<LightPost, bool> isEligible)
     {
         LightPost best = null;
@@ -223,6 +243,12 @@ public class CableController : MonoBehaviour
 
         Vector3 start = heldFromPost.AnchorPosition;
         Vector3 end = cableOrigin.position;
+
+        if (CrossesLockedCable(start, end, heldFromPost, null))
+        {
+            DropHeldCable();
+            return;
+        }
 
         heldLine.SetPosition(0, start);
         heldLine.SetPosition(1, end);
