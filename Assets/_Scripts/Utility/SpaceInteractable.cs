@@ -4,6 +4,7 @@ using UnityEngine.Rendering.Universal;
 public class SpaceInteractable : MonoBehaviour
 {
     [Header("Interaction")]
+    [SerializeField] JournalEntry journalEntry;
     public Collider2D interactionCollider;
     public float interactionDistance = 2;
 
@@ -19,6 +20,8 @@ public class SpaceInteractable : MonoBehaviour
     private Light2D auraLight;
     private float originalAuraIntensity;
     private bool highlighted; 
+
+
     private void Awake()
     {
         if (aura != null)
@@ -80,6 +83,13 @@ public class SpaceInteractable : MonoBehaviour
             levelTransition.loadLevel();
         else
             typewriter.showMessage(message);
+
+        if (journalEntry != null) UnlockEntry();
+    }
+
+    void UnlockEntry()
+    {
+        if (!journalEntry.isUnlocked) journalEntry.isUnlocked = true;
     }
 
     private void OnDisable()
