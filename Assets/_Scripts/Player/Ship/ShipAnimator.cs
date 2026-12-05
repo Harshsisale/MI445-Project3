@@ -2,15 +2,26 @@ using UnityEngine;
 
 public class ShipAnimator : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private ThrustController shipController;
+    private Animator animator;
+
+    private bool isMoving => InputManager.propelHeld && !InputManager.boostHeld;
+    private bool isBoosting => InputManager.boostHeld && InputManager.propelHeld;
+
+    void Awake()
     {
-        
+        shipController = GetComponent<ThrustController>();
+        animator = GetComponentInChildren<Animator>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        SetMovement();
+    }
+
+    void SetMovement()
+    {
+        animator.SetBool("isMoving", isMoving);
+        animator.SetBool("isBoosting", isBoosting);
     }
 }

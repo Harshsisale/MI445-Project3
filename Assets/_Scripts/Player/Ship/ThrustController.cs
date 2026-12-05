@@ -7,7 +7,6 @@ public class ThrustController : MonoBehaviour
     private ThrustStats currentStats;
 
     private Rigidbody2D rb;
-    private Vector2 moveDirection;
     public static Transform Instance;
 
     [SerializeField] private float turnSpeed = 360f;
