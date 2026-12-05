@@ -10,25 +10,33 @@ public class InputManager : MonoBehaviour
     public static Vector2 movement;
     public static Vector2 cursor;
     public static bool usingGamepad;
-
-    public static bool boostHeld;
-    public static bool propelHeld;
-    public static bool dashPressed;
-    public static bool interactPressed;
-    public static bool dropCablePressed;
-
-    private InputAction moveAction;
-    private InputAction boostAction;
-    private InputAction propelAction;
-    private InputAction dashAction;
-    private InputAction interactAction;
-    private InputAction dropCableAction;
-    private InputAction cursorPos;
-    private InputAction aimAction;
-
+    
     private static Vector2 stickAim;
     private static Vector2 lastAimDirection = Vector2.right;
     private const float AimDeadzone = 0.2f;
+
+    // Player
+    private InputAction moveAction;
+    private InputAction dropCableAction;
+    
+    public static bool dropCablePressed;
+
+    // Ship
+    private InputAction boostAction;
+    private InputAction propelAction;
+    
+    public static bool boostHeld;
+    public static bool propelHeld;
+
+    // General
+    private InputAction interactAction;
+    private InputAction cursorPos;
+    private InputAction aimAction;
+    private InputAction pauseAction;
+
+    public static bool interactPressed;
+    public static bool pausePressed;
+
 
 
     private void Awake()
@@ -38,13 +46,14 @@ public class InputManager : MonoBehaviour
         moveAction = playerInput.actions["Move"];
         boostAction = playerInput.actions["Boost"];
         propelAction = playerInput.actions["Propel"];
-        dashAction = playerInput.actions["Dash"];
 
         interactAction = playerInput.actions["Interact"];
         dropCableAction = playerInput.actions["DropCable"];
 
         cursorPos = playerInput.actions["Cursor"];
         aimAction = playerInput.actions["Aim"];
+
+        pauseAction = playerInput.actions["Pause"];
     }
 
     private void Update()
@@ -56,9 +65,10 @@ public class InputManager : MonoBehaviour
         boostHeld = boostAction.IsPressed();
         propelHeld = propelAction.IsPressed();
         
-        dashPressed = dashAction.WasPressedThisFrame();
         interactPressed = interactAction.WasPressedThisFrame();
         dropCablePressed = dropCableAction != null && dropCableAction.WasPressedThisFrame();
+
+        pausePressed = pauseAction.WasPressedThisFrame();
 
         if (stickAim.sqrMagnitude > AimDeadzone * AimDeadzone) 
             usingGamepad = true;
@@ -91,7 +101,7 @@ public class InputManager : MonoBehaviour
     {
         if (Gamepad.current == null) return;
 
-        if (propelHeld) Gamepad.current.SetMotorSpeeds(0.025f, 0.025f);
+        if (propelHeld) Gamepad.current.SetMotorSpeeds(0.015f, 0.015f);
         else if (propelHeld && boostHeld) Gamepad.current.SetMotorSpeeds(0.05f, 0.1f);
         else Gamepad.current.ResetHaptics();
     }
