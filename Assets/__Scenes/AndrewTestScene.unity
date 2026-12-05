@@ -1160,8 +1160,12 @@ PrefabInstance:
       value: LightPost
       objectReference: {fileID: 0}
     - target: {fileID: 4093068568542841218, guid: 10698f2815c495f4ba3640204222c397, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4093068568542841218, guid: 10698f2815c495f4ba3640204222c397, type: 3}
       propertyPath: m_SortingLayer
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4093068568542841218, guid: 10698f2815c495f4ba3640204222c397, type: 3}
       propertyPath: m_SortingOrder
@@ -1542,7 +1546,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1715557479
-  m_SortingLayer: -2
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5895880024489314735, guid: 32cd1b5fce722e244aedc626685316b4, type: 3}
