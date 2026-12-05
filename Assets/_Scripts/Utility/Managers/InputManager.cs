@@ -9,6 +9,9 @@ public class InputManager : MonoBehaviour
 
     public static Vector2 movement;
     public static Vector2 cursor;
+    public static Vector2 navigateUI;
+    private Vector2 previousNavigateUI;
+
     public static bool usingGamepad;
     
     private static Vector2 stickAim;
@@ -24,20 +27,26 @@ public class InputManager : MonoBehaviour
     // Ship
     private InputAction boostAction;
     private InputAction propelAction;
+    private InputAction journalAction;
     
     public static bool boostHeld;
     public static bool propelHeld;
+    public static bool journalPressed;
 
     // General
     private InputAction interactAction;
     private InputAction cursorPos;
     private InputAction aimAction;
     private InputAction pauseAction;
+    private InputAction navigateUIAction;
 
     public static bool interactPressed;
     public static bool pausePressed;
 
-
+    public static bool navigateRightPressed;
+    public static bool navigateLeftPressed;
+    public static bool navigateUpPressed;
+    public static bool navigateDownPressed;
 
     private void Awake()
     {
@@ -54,6 +63,8 @@ public class InputManager : MonoBehaviour
         aimAction = playerInput.actions["Aim"];
 
         pauseAction = playerInput.actions["Pause"];
+        journalAction = playerInput.actions["Journal"];
+        navigateUIAction = playerInput.actions["NavigateUI"];
     }
 
     private void Update()
@@ -69,6 +80,10 @@ public class InputManager : MonoBehaviour
         dropCablePressed = dropCableAction != null && dropCableAction.WasPressedThisFrame();
 
         pausePressed = pauseAction.WasPressedThisFrame();
+        journalPressed = journalAction.WasPressedThisFrame();
+
+        navigateUI = navigateUIAction.ReadValue<Vector2>();
+        GetUINavigation();
 
         if (stickAim.sqrMagnitude > AimDeadzone * AimDeadzone) 
             usingGamepad = true;
@@ -101,9 +116,20 @@ public class InputManager : MonoBehaviour
     {
         if (Gamepad.current == null) return;
 
-        if (propelHeld) Gamepad.current.SetMotorSpeeds(0.015f, 0.015f);
-        else if (propelHeld && boostHeld) Gamepad.current.SetMotorSpeeds(0.05f, 0.1f);
+        if (propelHeld && boostHeld) Gamepad.current.SetMotorSpeeds(0.05f, 0.1f);
+        else if (propelHeld) Gamepad.current.SetMotorSpeeds(0.015f, 0.015f);
         else Gamepad.current.ResetHaptics();
+    }
+
+    private void GetUINavigation()
+    {
+        navigateRightPressed = navigateUI.x > 0.1f && previousNavigateUI.x <= 0.1f;
+        navigateLeftPressed = navigateUI.x < -0.1f && previousNavigateUI.x >= -0.1f;
+
+        navigateUpPressed = navigateUI.y > 0.1f && previousNavigateUI.y <= 0.1f;
+        navigateDownPressed = navigateUI.y < -0.1f && previousNavigateUI.y >= -0.1f;
+
+        previousNavigateUI = navigateUI;
     }
 
     private void OnDisable()
