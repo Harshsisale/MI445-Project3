@@ -167,8 +167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e84acd55a214a94b9f74a405e7c17fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScrollUV
-  scrollFactor: 0.2
-  parallaxFactor: 5.5
+  scrollRatio: 0.2
   playerTransform: {fileID: 26467416}
 --- !u!64 &55356684
 MeshCollider:
@@ -258,7 +257,7 @@ Transform:
   m_GameObject: {fileID: 55356682}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.06159, y: -0.30157, z: 2}
+  m_LocalPosition: {x: 0, y: 0, z: 2}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -769,7 +768,7 @@ Transform:
   m_GameObject: {fileID: 1134443280}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.06159, y: -0.30157, z: 3}
+  m_LocalPosition: {x: 0, y: 0, z: 3}
   m_LocalScale: {x: 40, y: 40, z: 40}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -787,8 +786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e84acd55a214a94b9f74a405e7c17fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScrollUV
-  scrollFactor: 0.2
-  parallaxFactor: 5
+  scrollRatio: 0.05
   playerTransform: {fileID: 26467416}
 --- !u!1 &1514463762
 GameObject:
@@ -952,7 +950,7 @@ Transform:
   m_GameObject: {fileID: 1561969922}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.06159, y: 0.30157, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1075,7 +1073,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &2059813180
 SpriteRenderer:
   serializedVersion: 3

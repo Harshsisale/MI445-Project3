@@ -384,6 +384,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d7131e9b50c68e489fec19e474971f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipAnimator
+  idleMult: 1
+  moveMult: 2
+  boostMult: 3
 --- !u!50 &7481913733907417441
 Rigidbody2D:
   serializedVersion: 5
