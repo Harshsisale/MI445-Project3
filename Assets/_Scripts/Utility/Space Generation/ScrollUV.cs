@@ -5,13 +5,15 @@ public class ScrollUV : MonoBehaviour
 {
     [Tooltip("Determines the base scroll speed")]
     [SerializeField][Range(0f, 1f)] private float scrollRatio = 0.2f;
-    [SerializeField] private Transform playerTransform;
+    [SerializeField] private Transform followTransform;
 
     private Material spaceMat;
     private Vector2 uvPerUnit;
 
     void Awake()
     {
+        if (followTransform == null) followTransform = Camera.main.transform;
+
         spaceMat = GetComponent<MeshRenderer>().material;
     }
 
@@ -37,9 +39,9 @@ public class ScrollUV : MonoBehaviour
 
     void LateUpdate()
     {
-        Vector3 playerPos = playerTransform.position;
-        transform.position = new Vector3(playerPos.x, playerPos.y, transform.position.z); // keep the quad's depth
-        spaceMat.mainTextureOffset = new Vector2(playerPos.x * uvPerUnit.x, playerPos.y * uvPerUnit.y);
+        Vector3 followPos = followTransform.position;
+        transform.position = new Vector3(followPos.x, followPos.y, transform.position.z);
+        spaceMat.mainTextureOffset = new Vector2(followPos.x * uvPerUnit.x, followPos.y * uvPerUnit.y);
     }
 
     void OnDestroy()

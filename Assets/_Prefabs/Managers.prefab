@@ -164,7 +164,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 611a72af77297f04fb74192296b400f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceBounds
-  worldSize: {x: 50, y: 50}
+  worldSize: {x: 300, y: 300}
   target: {fileID: 0}
   moveWithTarget:
   - {fileID: 0}
