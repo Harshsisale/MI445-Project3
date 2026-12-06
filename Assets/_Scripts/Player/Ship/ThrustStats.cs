@@ -15,9 +15,4 @@ public class ThrustStats : ScriptableObject
     [Header("Physics")]
     public float Acceleration = 15f;
     public float Drag = 3f;
-    
-    [Header("Pull - Currently Not Used")]
-    public float PullStrength = 3f;
-    public float GrowthExponent = 2f;
-    public float MinPullDistance = 1f;
 }
