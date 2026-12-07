@@ -124,6 +124,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
   m_PrefabInstance: {fileID: 979608453}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &188257590
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 188257591}
+  - component: {fileID: 188257592}
+  m_Layer: 0
+  m_Name: SceneLoader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &188257591
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188257590}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2134940250}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &188257592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188257590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4c5d94aed2f3844b8e10b0d6e900355, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetLoader
+  spaceGameplay: {fileID: 1685639882}
+  pauseManager: {fileID: 1672934291}
 --- !u!1 &230633772
 GameObject:
   m_ObjectHideFlags: 0
@@ -362,14 +408,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 746489030}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0.34983, y: -1.40793, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1514463763}
   - {fileID: 1743435743}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &746489033
 MonoBehaviour:
@@ -465,6 +511,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 169ae10238192c344a3f249406b96028, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceInteractable
+  journalEntry: {fileID: 0}
   interactionCollider: {fileID: 885669006}
   interactionDistance: 2
   message: You can't land here.
@@ -622,7 +669,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1685639883}
     m_Modifications:
     - target: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -642,15 +689,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 568739540550343044, guid: e6fa41b92b198ea46a2d5be7403d0b2a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1002,12 +1049,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1013140434}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1070359554
 GameObject:
@@ -1081,12 +1128,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1070359554}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2134940250}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1071755476
 PrefabInstance:
@@ -1094,7 +1141,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2134940250}
     m_Modifications:
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1114,15 +1161,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1145,6 +1192,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
+--- !u!4 &1071755477 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
+  m_PrefabInstance: {fileID: 1071755476}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1096979567
 GameObject:
   m_ObjectHideFlags: 0
@@ -1169,7 +1221,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1096979567}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -5.27465, y: 1.69291, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1177,7 +1229,7 @@ Transform:
   - {fileID: 2059813181}
   - {fileID: 885669008}
   - {fileID: 2117936852}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1108985551 stripped
 GameObject:
@@ -1302,12 +1354,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1189274785}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -3.3088107, y: 3.0100079, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1324806463
 GameObject:
@@ -1496,6 +1548,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1514463762}
   m_CullTransparentMesh: 1
+--- !u!114 &1672934291 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3322376580989648338, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
+  m_PrefabInstance: {fileID: 1071755476}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d398ee8b06d674db30577633ed4311, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneManagement
+--- !u!1 &1685639882
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1685639883}
+  m_Layer: 0
+  m_Name: SpaceGameplay
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1685639883
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685639882}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2100307624}
+  - {fileID: 2123623557}
+  - {fileID: 1013140436}
+  - {fileID: 26467416}
+  - {fileID: 746489032}
+  - {fileID: 1096979568}
+  - {fileID: 1189274787}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1719108922
 GameObject:
   m_ObjectHideFlags: 0
@@ -1958,10 +2059,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 169ae10238192c344a3f249406b96028, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceInteractable
+  journalEntry: {fileID: 0}
   interactionCollider: {fileID: 2059813183}
   interactionDistance: 2
   message: You can't land here.
-  levelTransition: {fileID: 2059813182}
+  levelTransition: {fileID: 0}
+  planetLoader: {fileID: 188257592}
+  planetSceneName: additve_test
   aura: {fileID: 230633772}
   pulseSpeed: 3
   pulseSize: 0.8
@@ -2053,11 +2157,11 @@ Transform:
   m_GameObject: {fileID: 2100307621}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.5, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2100307625
 MonoBehaviour:
@@ -2242,6 +2346,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 169ae10238192c344a3f249406b96028, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceInteractable
+  journalEntry: {fileID: 0}
   interactionCollider: {fileID: 2117936855}
   interactionDistance: 2
   message: 'A beautiful nebula, nowhere to land nearby. '
@@ -2354,12 +2459,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2123623555}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.5, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1685639883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2123623558
 MonoBehaviour:
@@ -2370,70 +2475,53 @@ MonoBehaviour:
   m_GameObject: {fileID: 2123623555}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b5d7c088409d9a40b7b09aa707777f8, type: 3}
+  m_Script: {fileID: 11500000, guid: b617507da6d07e749b7efdb34e1173e1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineOrbitalFollow
-  TargetOffset: {x: 0, y: 0.5, z: 0}
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineFollow
   TrackerSettings:
     BindingMode: 4
     PositionDamping: {x: 1, y: 1, z: 1}
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  OrbitStyle: 0
-  Radius: 0
-  Orbits:
-    Top:
-      Radius: 2
-      Height: 5
-    Center:
-      Radius: 4
-      Height: 2.25
-    Bottom:
-      Radius: 2.5
-      Height: 0.1
-    SplineCurvature: 0.5
-  RecenteringTarget: 2
-  HorizontalAxis:
-    Value: 0
-    Center: 0
-    Range: {x: -180, y: 180}
-    Wrap: 1
-    Recentering:
-      Enabled: 0
-      Wait: 1
-      Time: 2
-    Restrictions: 0
-  VerticalAxis:
-    Value: 17.5
-    Center: 17.5
-    Range: {x: -10, y: 45}
-    Wrap: 0
-    Recentering:
-      Enabled: 0
-      Wait: 1
-      Time: 2
-    Restrictions: 0
-  RadialAxis:
-    Value: 1
-    Center: 1
-    Range: {x: 1, y: 1}
-    Wrap: 0
-    Recentering:
-      Enabled: 0
-      Wait: 1
-      Time: 2
-    Restrictions: 0
+  FollowOffset: {x: 0, y: 0, z: -10}
+--- !u!1 &2134940249
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2134940250}
+  m_Layer: 0
+  m_Name: GameSession
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2134940250
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134940249}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 188257591}
+  - {fileID: 1071755477}
+  - {fileID: 1070359557}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 2100307624}
-  - {fileID: 2123623557}
-  - {fileID: 1013140436}
-  - {fileID: 1071755476}
-  - {fileID: 979608453}
-  - {fileID: 746489032}
-  - {fileID: 1070359557}
-  - {fileID: 1096979568}
-  - {fileID: 1189274787}
+  - {fileID: 1685639883}
+  - {fileID: 2134940250}

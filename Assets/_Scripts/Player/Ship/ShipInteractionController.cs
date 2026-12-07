@@ -90,9 +90,12 @@ public class ShipInteractionController : MonoBehaviour
         typewriter.hideText();
         messageSource = null;
 
-        // Remember which object owns the message.
-        if (currentTarget.levelTransition == null)
+        // Remember which object owns the dialogue message.
+        if (currentTarget.levelTransition == null &&
+            currentTarget.planetLoader == null)
+        {
             messageSource = currentTarget;
+        }
 
         currentTarget.Interact(typewriter);
     }
