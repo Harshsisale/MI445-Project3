@@ -1,0 +1,115 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using TMPro;
+using System;
+
+public class RebindKey : MonoBehaviour
+{
+    private const string SaveKey = "input_rebinds";
+
+    [Tooltip("The name of the action this is supposed to bind. Must match the control map")]
+    [SerializeField] private string actionName;
+    [Tooltip("Index of binding within the action. Eg: Boost[0] is shift, Boost[1] is right trigger")]
+    [SerializeField] private int bindingIdx = 0;
+    [SerializeField] private TMP_Text keyLabel;
+
+    private InputAction inputAction;
+    private InputActionRebindingExtensions.RebindingOperation rebindOperation;
+
+    public static bool IsRebinding { get; private set; }
+
+    void Start()
+    {
+        inputAction = InputManager.playerInput.actions[actionName];
+        RefreshLabel();
+    }
+
+    public void StartRebinding()
+    {
+        if (rebindOperation != null) return;
+
+        IsRebinding = true;
+
+        inputAction.Disable();                                  // An action needs to be disable while being rebound
+
+        string currentPath = inputAction.bindings[bindingIdx].effectivePath;
+        bool isGamepad = currentPath.StartsWith("<Gamepad>");
+
+        keyLabel.text = isGamepad ? "Press a key... (Select to cancel)" : "Press a key... (Esc to cancel)";
+
+        var op = inputAction.PerformInteractiveRebinding(bindingIdx)
+            .WithCancelingThrough(isGamepad ? "<Gamepad>/select" : "<Keyboard>/escape")  // only one cancel control is allowed
+            .WithControlsExcluding("<Mouse>/position")
+            .WithControlsExcluding("<Mouse>/delta")
+            .OnMatchWaitForAnother(0.1f)
+            .OnComplete(_ => FinishRebinding(true))
+            .OnCancel(_ => FinishRebinding(false));
+
+        if (isGamepad)
+        {
+            op.WithControlsHavingToMatchPath("<Gamepad>");
+        }
+        else
+        {
+            op.WithControlsHavingToMatchPath("<Keyboard>");
+            op.WithControlsHavingToMatchPath("<Mouse>");
+        }
+
+        rebindOperation = op.Start();
+            
+    }
+
+    // For defaults, apparently. So fancy
+    public void ResetBinding()
+    {
+        inputAction.RemoveBindingOverride(bindingIdx);
+        
+        SaveBinding();
+        RefreshLabel();
+
+    }
+
+    private void FinishRebinding(bool save)
+    {
+        rebindOperation.Dispose();
+        rebindOperation = null;
+        inputAction.Enable();
+
+        if (save) SaveBinding();
+        RefreshLabel();
+
+        IsRebinding = false;
+    }
+
+    void RefreshLabel()
+    {
+        keyLabel.text = inputAction.GetBindingDisplayString(bindingIdx);
+    }
+
+    private static void SaveBinding()
+    {
+        string json = InputManager.playerInput.actions.SaveBindingOverridesAsJson();
+        PlayerPrefs.SetString(SaveKey, json);
+        PlayerPrefs.Save();
+    }
+
+    public static void LoadSaved()
+    {
+        string json = PlayerPrefs.GetString(SaveKey, "");
+        if (!string.IsNullOrEmpty(json))
+        {
+            InputManager.playerInput.actions.LoadBindingOverridesFromJson(json);
+        }
+    }
+
+    void OnDestroy() 
+    {
+        if (rebindOperation != null)
+        {
+            rebindOperation.Dispose();
+            inputAction.Enable();
+        }    
+
+        IsRebinding = false;
+    }
+}
