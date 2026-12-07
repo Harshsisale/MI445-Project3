@@ -549,7 +549,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 175, y: 0}
-  m_SizeDelta: {x: 450, y: 500}
+  m_SizeDelta: {x: 500, y: 500}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!222 &8798433183682544228
 CanvasRenderer:
@@ -579,7 +579,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5895880024489314735, guid: 32cd1b5fce722e244aedc626685316b4, type: 3}
+  m_Sprite: {fileID: 1194119117126286006, guid: 20f63b6d8ae203d428ff0c1f8972aa29, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -875,7 +875,7 @@ GameObject:
   - component: {fileID: 7794984697385667508}
   - component: {fileID: 2301327401181195747}
   m_Layer: 5
-  m_Name: EntryHeader
+  m_Name: EntryTitle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
