@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: mars_ground_rock_ground_2048_0
+  m_Name: tile bottom right
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 21300000, guid: 15931506bc390d3449daf56e037d3812, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5007f75c1afeb6a43bda58ba9e00cac2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
