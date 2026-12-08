@@ -26,6 +26,7 @@ public class CableController : MonoBehaviour
     [SerializeField] private LayerMask obstacleLayers = ~0;
     private readonly RaycastHit2D[] obstacleHits = new RaycastHit2D[16];
 
+    /// Cable between two posts. A is outgoing end, B is incoming end
     private class Segment
     {
         public LightPost a;
@@ -40,6 +41,7 @@ public class CableController : MonoBehaviour
     private Light2D heldLight;
     private Material runtimeMaterial;
 
+    /// Picks material used for cables
     void Awake()
     {
         runtimeMaterial = cableMaterial != null
@@ -47,6 +49,7 @@ public class CableController : MonoBehaviour
             : new Material(Shader.Find("Sprites/Default"));
     }
 
+    /// Reads input each frame, keeps carried cable following player
     void Update()
     {
         if (InputManager.interactPressed) TryConnect();
@@ -54,6 +57,8 @@ public class CableController : MonoBehaviour
         UpdateHeldLine();
     }
 
+    /// Called when Interact pressed
+    /// If not holding cable, picks up from nearest valid post. If holding cable, tries to lock to nearest valid post
     private void TryConnect()
     {
         if (heldFromPost == null)
@@ -68,6 +73,7 @@ public class CableController : MonoBehaviour
         }
     }
 
+    /// Begins carrying new cable from given post. Creates line/light & marks post as connected
     private void StartHolding(LightPost post)
     {
         heldFromPost = post;
@@ -75,6 +81,8 @@ public class CableController : MonoBehaviour
         post.SetConnected(true);
     }
 
+    /// Locks currently held cable between posts, records as finished segment
+    /// If target post can still send out cable, player carries new cable. Otherwise player stops carrying
     private void LockHeldCableTo(LightPost post)
     {
         heldLine.SetPosition(0, heldFromPost.AnchorPosition);
@@ -97,6 +105,8 @@ public class CableController : MonoBehaviour
         }
     }
 
+    /// Called when drop button pressed
+    /// If player is standing on finished cable, it is removed. Otherwise, current cable being held (if any) dropped
     private void HandleDrop()
     {
         Segment underPlayer = FindSegmentUnderPlayer();
@@ -109,6 +119,7 @@ public class CableController : MonoBehaviour
         DropHeldCable();
     }
 
+    /// Destroys cable being carried. Used automatically when held cable crosses another cable/hits collider
     private void DropHeldCable()
     {
         if (heldFromPost == null) return;
@@ -123,6 +134,7 @@ public class CableController : MonoBehaviour
         RefreshPostConnected(post);
     }
 
+    /// Deletes finished cable and updates lit state of posts at both ends
     private void RemoveSegment(Segment seg)
     {
         lockedSegments.Remove(seg);
@@ -132,6 +144,7 @@ public class CableController : MonoBehaviour
         RefreshPostConnected(seg.b);
     }
 
+    /// Returns finished cable closest to player, as long as within cableGrabDistance
     private Segment FindSegmentUnderPlayer()
     {
         Segment best = null;
@@ -146,6 +159,7 @@ public class CableController : MonoBehaviour
         return best;
     }
 
+    /// Shortest distance from point p to line segment a-b
     private static float DistanceToSegment(Vector2 p, Vector2 a, Vector2 b)
     {
         Vector2 ab = b - a;
@@ -155,12 +169,15 @@ public class CableController : MonoBehaviour
         float t = Mathf.Clamp01(Vector2.Dot(p - a, ab) / lenSq);
         return Vector2.Distance(p, a + ab * t);
     }
+
+    /// Sets a connected post's state
     private void RefreshPostConnected(LightPost post)
     {
         if (post == null) return;
         post.SetConnected(IsPostUsed(post) || post == heldFromPost);
     }
 
+    /// True if finished cable attached to post
     private bool IsPostUsed(LightPost post)
     {
         foreach (Segment s in lockedSegments)
@@ -168,6 +185,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// True if post already has one outgoing cable
     private bool HasOutgoing(LightPost post)
     {
         foreach (Segment s in lockedSegments)
@@ -175,6 +193,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// True if post already has one incoming cable
     private bool HasIncoming(LightPost post)
     {
         foreach (Segment s in lockedSegments)
@@ -182,6 +201,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// Follows post's outgoing cable, returns the post at the other end
     private LightPost GetNext(LightPost post)
     {
         foreach (Segment s in lockedSegments)
@@ -189,6 +209,7 @@ public class CableController : MonoBehaviour
         return null;
     }
 
+    /// Checks if connecting cable will make loop
     private bool WouldCreateLoop(LightPost from, LightPost to)
     {
         LightPost current = to;
@@ -202,6 +223,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// Checks if connecting cable crosses finished cable
     private bool CrossesLockedCable(Vector2 start, Vector2 end, LightPost ignoreA, LightPost ignoreB)
     {
         foreach (Segment s in lockedSegments)
@@ -214,6 +236,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// Checks if cable hits a collider
     private bool HitsObstacle(Vector2 start, Vector2 end, LightPost ignoreA, LightPost ignoreB)
     {
         ContactFilter2D filter = new ContactFilter2D { useTriggers = false };
@@ -234,6 +257,7 @@ public class CableController : MonoBehaviour
         return false;
     }
 
+    /// True if segment p1-p2 properly crosses segment p3-p4
     private static bool SegmentsIntersect(Vector2 p1, Vector2 p2, Vector2 p3, Vector2 p4)
     {
         float d1 = Cross(p4 - p3, p1 - p3);
@@ -243,8 +267,10 @@ public class CableController : MonoBehaviour
         return d1 * d2 < 0f && d3 * d4 < 0f;
     }
 
+    /// 2D cross product
     private static float Cross(Vector2 a, Vector2 b) => a.x * b.y - a.y * b.x;
 
+    /// Returns the closest eligible post within interactRange 
     private LightPost FindNearestPost(System.Func<LightPost, bool> isEligible)
     {
         LightPost best = null;
@@ -260,6 +286,7 @@ public class CableController : MonoBehaviour
         return best;
     }
 
+    /// Drops cable if crosses finished cable or collider. Otherwise, stretches cable from start post to player
     private void UpdateHeldLine()
     {
         if (heldLine == null) return;
@@ -278,6 +305,7 @@ public class CableController : MonoBehaviour
         UpdateLightShape(heldLight, start, end);
     }
 
+    /// Creates new cable GameObject with LineRenderer 
     private LineRenderer CreateLine(out Light2D light)
     {
         GameObject go = new GameObject("CableSegment");
@@ -299,6 +327,7 @@ public class CableController : MonoBehaviour
         return lr;
     }
 
+    /// Creates freeform Light2D as child of given cable object
     private Light2D CreateLight(Transform parent)
     {
         GameObject go = new GameObject("CableLight");
@@ -313,6 +342,7 @@ public class CableController : MonoBehaviour
         return l;
     }
 
+    /// Reshapes cable's light so the glow follows the cable
     private void UpdateLightShape(Light2D l, Vector3 a, Vector3 b)
     {
         if (l == null) return;
