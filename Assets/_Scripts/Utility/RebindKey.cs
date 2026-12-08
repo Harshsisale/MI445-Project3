@@ -24,6 +24,17 @@ public class RebindKey : MonoBehaviour
         RefreshLabel();
     }
 
+    void Update()
+    {
+        if (rebindOperation == null) return;
+
+        bool cancel =
+            (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) ||
+            (Gamepad.current != null && Gamepad.current.selectButton.wasPressedThisFrame);
+
+        if (cancel) rebindOperation.Cancel();
+    }
+
     public void StartRebinding()
     {
         if (rebindOperation != null) return;
@@ -35,10 +46,11 @@ public class RebindKey : MonoBehaviour
         string currentPath = inputAction.bindings[bindingIdx].effectivePath;
         bool isGamepad = currentPath.StartsWith("<Gamepad>");
 
-        keyLabel.text = isGamepad ? "Press a key... (Select to cancel)" : "Press a key... (Esc to cancel)";
+        keyLabel.text = "Press a key... (Esc/Select to cancel)";
 
         var op = inputAction.PerformInteractiveRebinding(bindingIdx)
-            .WithCancelingThrough(isGamepad ? "<Gamepad>/select" : "<Keyboard>/escape")  // only one cancel control is allowed
+            .WithControlsExcluding("<Keyboard>/escape")
+            .WithControlsExcluding("<Gamepad>/select")
             .WithControlsExcluding("<Mouse>/position")
             .WithControlsExcluding("<Mouse>/delta")
             .OnMatchWaitForAnother(0.1f)

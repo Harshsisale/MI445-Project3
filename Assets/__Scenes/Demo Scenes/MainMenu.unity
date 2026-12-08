@@ -211,11 +211,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &43726654 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4989442102886612627, guid: f3d1294f225971c489993c862a722eb8, type: 3}
-  m_PrefabInstance: {fileID: 1988711814}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &74010380
 GameObject:
   m_ObjectHideFlags: 0
@@ -741,7 +736,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1d398ee8b06d674db30577633ed4311, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManagement
-  pauseMenu: {fileID: 43726654}
 --- !u!4 &1530019481
 Transform:
   m_ObjectHideFlags: 0
@@ -905,7 +899,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 169.7, y: 102.1}
+  m_SizeDelta: {x: 180, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1691546040
 MonoBehaviour:
@@ -964,6 +958,14 @@ PrefabInstance:
     - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_Name
       value: UI Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 1796284549592392952, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 1796284549592392952, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 800
       objectReference: {fileID: 0}
     - target: {fileID: 2028669363417652313, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
