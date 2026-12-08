@@ -114,6 +114,11 @@ public class RebindKey : MonoBehaviour
         }
     }
 
+    void OnDisable()
+    {
+        if (rebindOperation != null) rebindOperation.Cancel();
+    }
+
     void OnDestroy() 
     {
         if (rebindOperation != null)
