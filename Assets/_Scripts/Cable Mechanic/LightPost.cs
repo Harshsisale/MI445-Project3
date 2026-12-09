@@ -4,8 +4,15 @@ using UnityEngine;
 public class LightPost : MonoBehaviour
 {
     [SerializeField] private Transform anchorPoint;
+    [SerializeField] private PostType postType = PostType.Normal;
 
-    /// Every enabled LightPost in scene
+    /// Types of light post
+    public enum PostType { Normal, End }
+
+    /// Whether normal or end
+    public PostType Type => postType;
+
+    /// Every enabled post in scene
     public static readonly List<LightPost> All = new List<LightPost>();
 
     /// True while at least one cable attached to post

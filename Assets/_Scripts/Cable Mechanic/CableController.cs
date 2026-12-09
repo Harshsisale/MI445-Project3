@@ -1,6 +1,8 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
+using static LightPost;
 
 public class CableController : MonoBehaviour
 {
@@ -23,6 +25,12 @@ public class CableController : MonoBehaviour
     [SerializeField] private float lightFalloffSize = 1.5f;
     [SerializeField][Range(0f, 1f)] private float lightFalloffStrength = 0.5f;
 
+    [Header("Puzzle Flash")]
+    [SerializeField] private Color flashColor = Color.white;
+    [SerializeField] private float flashDuration = 0.8f;
+    [SerializeField] private float flashIntensityMultiplier = 3f;
+    [SerializeField] private float flashFalloffMultiplier = 2f;
+
     [SerializeField] private LayerMask obstacleLayers = ~0;
     private readonly RaycastHit2D[] obstacleHits = new RaycastHit2D[16];
 
@@ -32,6 +40,7 @@ public class CableController : MonoBehaviour
         public LightPost a;
         public LightPost b;
         public LineRenderer line;
+        public Light2D light;
     }
 
     private readonly List<Segment> lockedSegments = new List<Segment>();
@@ -63,12 +72,12 @@ public class CableController : MonoBehaviour
     {
         if (heldFromPost == null)
         {
-            LightPost post = FindNearestPost(p => !HasOutgoing(p));
+            LightPost post = FindNearestPost(p => !HasOutgoing(p) && !IsLockedByPuzzle(p));
             if (post != null) StartHolding(post);
         }
         else
         {
-            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !IsLockedByPuzzle(p));
             if (post != null) LockHeldCableTo(post);
         }
     }
@@ -81,18 +90,111 @@ public class CableController : MonoBehaviour
         post.SetConnected(true);
     }
 
+    /// Checks every puzzle against current cables.
+    private void CheckPuzzles()
+    {
+        foreach (CablePuzzle puzzle in new List<CablePuzzle>(CablePuzzle.All))
+        {
+            if (puzzle == null || puzzle.EndA == null || puzzle.EndB == null) continue;
+
+            List<Segment> chain = FindChain(puzzle.EndA, puzzle.EndB);
+            bool connected = chain != null;
+
+            if (connected && !puzzle.IsSolved) StartCoroutine(FlashSegments(chain));
+            puzzle.SetSolved(connected);
+        }
+    }
+
+    /// Returns cables linking posts x and y
+    private List<Segment> FindChain(LightPost x, LightPost y)
+    {
+        return WalkChain(x, y) ?? WalkChain(y, x);
+    }
+
+    /// Follows outgoing cables & returns
+    private List<Segment> WalkChain(LightPost from, LightPost to)
+    {
+        List<Segment> path = new List<Segment>();
+        LightPost current = from;
+        int guard = lockedSegments.Count + 1;
+
+        while (current != null && current != to && guard-- > 0)
+        {
+            Segment next = GetOutgoingSegment(current);
+            if (next == null) return null;
+
+            path.Add(next);
+            current = next.b;
+        }
+
+        return current == to ? path : null;
+    }
+
+    /// Returns finished cable that starts at post
+    private Segment GetOutgoingSegment(LightPost post)
+    {
+        foreach (Segment s in lockedSegments)
+            if (s.a == post) return s;
+        return null;
+    }
+
+    /// Briefly flashes the given cables over flashDuration
+    private IEnumerator FlashSegments(List<Segment> segments)
+    {
+        float elapsed = 0f;
+
+        while (elapsed < flashDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / flashDuration);
+            ApplyFlash(segments, (1f - t) * (1f - t));
+            yield return null;
+        }
+
+        ApplyFlash(segments, 0f);
+    }
+
+    /// Sets cable's ligh to make flash effect
+    private void ApplyFlash(List<Segment> segments, float strength)
+    {
+        foreach (Segment s in segments)
+        {
+            if (s.line == null) continue;
+
+            Color c = Color.Lerp(cableColor, flashColor, strength);
+            s.line.startColor = c;
+            s.line.endColor = c;
+
+            if (s.light != null)
+            {
+                s.light.intensity = Mathf.Lerp(lightIntensity, lightIntensity * flashIntensityMultiplier, strength);
+                s.light.shapeLightFalloffSize = Mathf.Lerp(lightFalloffSize, lightFalloffSize * flashFalloffMultiplier, strength);
+            }
+        }
+    }
+
+    /// True if post is an End post of solved puzzle
+    private bool IsLockedByPuzzle(LightPost post)
+    {
+        foreach (CablePuzzle puzzle in CablePuzzle.All)
+            if (puzzle.IsSolved && (puzzle.EndA == post || puzzle.EndB == post)) return true;
+        return false;
+    }
+
     /// Locks currently held cable between posts, records as finished segment
-    /// If target post can still send out cable, player carries new cable. Otherwise player stops carrying
+    /// If post can still send out cable, player carries new cable. Otherwise player stops carrying
     private void LockHeldCableTo(LightPost post)
     {
         heldLine.SetPosition(0, heldFromPost.AnchorPosition);
         heldLine.SetPosition(1, post.AnchorPosition);
         UpdateLightShape(heldLight, heldFromPost.AnchorPosition, post.AnchorPosition);
 
-        lockedSegments.Add(new Segment { a = heldFromPost, b = post, line = heldLine });
+        lockedSegments.Add(new Segment { a = heldFromPost, b = post, line = heldLine, light = heldLight });
         post.SetConnected(true);
 
-        if (HasOutgoing(post))
+        CheckPuzzles();
+
+        if (HasOutgoing(post) || post.Type == PostType.End || IsLockedByPuzzle(post))
         {
             heldFromPost = null;
             heldLine = null;
@@ -142,6 +244,8 @@ public class CableController : MonoBehaviour
 
         RefreshPostConnected(seg.a);
         RefreshPostConnected(seg.b);
+
+        CheckPuzzles();
     }
 
     /// Returns finished cable closest to player, as long as within cableGrabDistance
