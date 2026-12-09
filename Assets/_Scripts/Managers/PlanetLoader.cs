@@ -86,9 +86,12 @@ public class PlanetLoader : MonoBehaviour
     private IEnumerator LeavePlanetRoutine()
     {
         isTransitioning = true;
-
+        
+        bool pauseWasEnabled = pauseManager.enabled;
+        pauseManager.enabled = false;
         try
         {
+            yield return fadeToBlack.Fadein();
             SceneManager.SetActiveScene(spaceScene);
             yield return SceneManager.UnloadSceneAsync(planetScene);
             planetScene = default;
@@ -99,7 +102,10 @@ public class PlanetLoader : MonoBehaviour
                 RestoreSpace();
             else
                 isTransitioning = false;
+
+            pauseManager.enabled = pauseWasEnabled;
         }
+        yield return fadeToBlack.Fadeout();
     }
 
     private void RestoreSpace()
