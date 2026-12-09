@@ -207,7 +207,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2969609443041952313, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3877253656231053652, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Name
@@ -220,6 +220,14 @@ PrefabInstance:
     - target: {fileID: 6396102671642011913, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: isEverywhere
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8734638343181106203, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_Size.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8734638343181106203, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_Size.y
+      value: 3.8
       objectReference: {fileID: 0}
     - target: {fileID: 8749314733887814271, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Constraints
@@ -1288,6 +1296,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LightPostFlower (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 4228684765803272448, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+      propertyPath: postType
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1298,6 +1310,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 990892587659039422, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
   m_PrefabInstance: {fileID: 503185892}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &503185894 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4228684765803272448, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+  m_PrefabInstance: {fileID: 503185892}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f46a9f12265a024ebcb391790d0b44e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightPost
 --- !u!1 &563570931
 GameObject:
   m_ObjectHideFlags: 0
@@ -1458,6 +1481,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LightPostFlower
       objectReference: {fileID: 0}
+    - target: {fileID: 4228684765803272448, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+      propertyPath: postType
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1468,6 +1495,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 990892587659039422, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
   m_PrefabInstance: {fileID: 591610665}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &591610667 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4228684765803272448, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+  m_PrefabInstance: {fileID: 591610665}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f46a9f12265a024ebcb391790d0b44e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightPost
 --- !u!1001 &674085743
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -98091,6 +98129,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1949266815}
+  - component: {fileID: 1949266816}
   m_Layer: 0
   m_Name: LP_Tutorial_A
   m_TagString: Untagged
@@ -98131,6 +98170,26 @@ Transform:
   - {fileID: 469905844}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1949266816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1949266814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d99b7b61c5b22b04fbe5cbdf6ad64d6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CablePuzzle
+  endA: {fileID: 591610667}
+  endB: {fileID: 503185894}
+  onSolved:
+    m_PersistentCalls:
+      m_Calls: []
+  onBroken:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &1961832243
 PrefabInstance:
   m_ObjectHideFlags: 0
