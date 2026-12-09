@@ -16635,12 +16635,20 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 2829616402289977813, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2829616402289977813, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
       propertyPath: m_SortingLayerID
       value: -880172109
       objectReference: {fileID: 0}
     - target: {fileID: 3300535657612430904, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
       propertyPath: m_Name
       value: LightPostFlower (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300535657612430904, guid: c09f752f9f62212488ac1f62c8b5aec8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
