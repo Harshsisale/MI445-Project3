@@ -1,11 +1,11 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
 public class PlanetLoader : MonoBehaviour
 {
     [SerializeField] private GameObject spaceGameplay;
     [SerializeField] private SceneManagement pauseManager;
+    [SerializeField] private FadeToBlack fadeToBlack;
 
     private Scene spaceScene;
     private Scene planetScene;
@@ -45,6 +45,7 @@ public class PlanetLoader : MonoBehaviour
         isTransitioning = true;
         bool pauseWasEnabled = pauseManager.enabled;
         pauseManager.enabled = false;
+        yield return fadeToBlack.Fadein();
         spaceGameplay.SetActive(false);
 
         try
@@ -52,8 +53,11 @@ public class PlanetLoader : MonoBehaviour
             yield return SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive);
             planetScene = SceneManager.GetSceneByName(sceneName);
 
-            if (planetScene.isLoaded)
+            if (planetScene.isLoaded){
                 SceneManager.SetActiveScene(planetScene);
+                yield return fadeToBlack.Fadeout();
+            }
+                
             else
                 Debug.LogError("PlanetLoader: Failed to load scene: " + sceneName, this);
         }
@@ -61,6 +65,7 @@ public class PlanetLoader : MonoBehaviour
         {
             if (!planetScene.isLoaded)
                 RestoreSpace();
+
             else
                 isTransitioning = false;
 

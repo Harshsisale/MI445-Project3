@@ -8,7 +8,7 @@ public class FadeToBlack : MonoBehaviour
     [Tooltip("How long the fade sequence lasts")]   
     [SerializeField] private float fadeDuration = 0.7f;
 
-    private IEnumerator FadeSequence()
+    public IEnumerator Fadein()
     {
         // Slow down time
         Time.timeScale = 0.2f;
@@ -21,17 +21,19 @@ public class FadeToBlack : MonoBehaviour
             fadeOverlay.alpha = Mathf.Lerp(0f, 1f, timer / fadeDuration);
             yield return null;
         }
-
-        // Reset time scale
-        Time.timeScale = 1f;
-
-        // Fade back in
-        timer = 0f;
+    }
+    public IEnumerator Fadeout()
+    {
+        // Fade the screen back to normal
+        float timer = 0f;
         while (timer < fadeDuration)
         {
             timer += Time.unscaledDeltaTime;
             fadeOverlay.alpha = Mathf.Lerp(1f, 0f, timer / fadeDuration);
             yield return null;
         }
+
+        // Restore time scale
+        Time.timeScale = 1f;
     }
 }
