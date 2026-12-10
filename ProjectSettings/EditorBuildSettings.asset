@@ -26,5 +26,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/__Scenes/Tutorial_a2.unity
     guid: 1e6679f063f7e6e4181f13067187f5e8
+  - enabled: 1
+    path: Assets/__Scenes/MantisMansionLevelwCorners.unity
+    guid: 9f5e0d1918199b24a9bd063e6ea56184
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
