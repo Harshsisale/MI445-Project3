@@ -5,12 +5,13 @@ public class LightPost : MonoBehaviour
 {
     [SerializeField] private Transform anchorPoint;
     [SerializeField] private PostType postType = PostType.Normal;
+    [SerializeField] private PostColor colorType = PostColor.White;
 
-    /// Types of light post
     public enum PostType { Normal, End }
+    public enum PostColor { White, Red, Blue, Green }
 
-    /// Whether normal or end
     public PostType Type => postType;
+    public PostColor ColorType => colorType;
 
     /// Every enabled post in scene
     public static readonly List<LightPost> All = new List<LightPost>();
