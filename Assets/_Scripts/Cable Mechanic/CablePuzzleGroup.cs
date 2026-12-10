@@ -16,7 +16,7 @@ public class CablePuzzleGroup : MonoBehaviour
     public UnityEvent onSolved;
     public UnityEvent onBroken;
     private int currentCount;
-    private bool isComplete;
+    private bool isSolved;
 
 
 
