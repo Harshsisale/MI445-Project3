@@ -33,4 +33,12 @@ public class LightPost : MonoBehaviour
     {
         IsConnected = connected;
     }
+
+    /// Same color, or either post is White (universal).
+    public bool CanConnectTo(LightPost other)
+    {
+        return colorType == PostColor.White
+            || other.colorType == PostColor.White
+            || colorType == other.colorType;
+    }
 }

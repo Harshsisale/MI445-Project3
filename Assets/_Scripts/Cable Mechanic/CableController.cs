@@ -137,7 +137,7 @@ public class CableController : MonoBehaviour
         }
         else
         {
-            LightPost post = FindNearestPost(p => p != heldFromPost && p.ColorType == heldFromPost.ColorType && ConnectionCount(p) < maxConnectionsPerPost && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && heldFromPost.CanConnectTo(p) && ConnectionCount(p) < maxConnectionsPerPost && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
             if (post != null) LockHeldCableTo(post);
         }
     }
