@@ -4,7 +4,7 @@ public class JournalTrigger : MonoBehaviour
 {
     [SerializeField] JournalEntry journalEntry;
 
-    void UnlockEntry()
+    public void UnlockEntry()
     {
         if (!journalEntry.isUnlocked) journalEntry.isUnlocked = true;
     }

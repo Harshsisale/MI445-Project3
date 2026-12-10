@@ -79,7 +79,7 @@ public class InputManager : MonoBehaviour
         interactPressed = interactAction.WasPressedThisFrame();
         dropCablePressed = dropCableAction != null && dropCableAction.WasPressedThisFrame();
 
-        pausePressed = pauseAction.WasPressedThisFrame();
+        if (!RebindKey.IsRebinding) pausePressed = pauseAction.WasPressedThisFrame();
         journalPressed = journalAction.WasPressedThisFrame();
 
         navigateUI = navigateUIAction.ReadValue<Vector2>();

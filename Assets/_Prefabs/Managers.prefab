@@ -75,6 +75,59 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!1 &3776954752041999263
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6887446101067077489}
+  - component: {fileID: 3517237661942836129}
+  m_Layer: 0
+  m_Name: PauseManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6887446101067077489
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3776954752041999263}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 14698976898819845}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3517237661942836129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3776954752041999263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25020870b0fccde48b971e5c175fdcad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseManager
+  pauseMenu: {fileID: 0}
+  menuPages:
+  - name: PausePage
+    gameObject: {fileID: 0}
+    firstSelected: {fileID: 0}
+  - name: KeybindPage
+    gameObject: {fileID: 0}
+    firstSelected: {fileID: 0}
+  mainPageName: PausePage
 --- !u!1 &3881793642657423219
 GameObject:
   m_ObjectHideFlags: 0
@@ -119,7 +172,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1d398ee8b06d674db30577633ed4311, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManagement
-  pauseMenu: {fileID: 0}
 --- !u!1 &4361347321749178746
 GameObject:
   m_ObjectHideFlags: 0
@@ -202,6 +254,7 @@ Transform:
   - {fileID: 5895745460128463394}
   - {fileID: 6365448238110175317}
   - {fileID: 3907237087453669983}
+  - {fileID: 6887446101067077489}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7262276461563763484
@@ -251,6 +304,7 @@ MonoBehaviour:
   journal: {fileID: 0}
   entries:
   - {fileID: 11400000, guid: dc8b000a7e587b844b4e5b9388d1180a, type: 2}
+  - {fileID: 11400000, guid: 553e290904f1f0c4c954fb2f6cdfe67b, type: 2}
   - {fileID: 11400000, guid: 776301074f89b0d42b52f94f1932c1a3, type: 2}
   - {fileID: 11400000, guid: 0f12f1a4e4de0d341929df9c8b706b07, type: 2}
   - {fileID: 11400000, guid: c1a1b88a40af51c45a5cc8580b0680af, type: 2}
