@@ -213,6 +213,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_Intensity
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 6396102671642011913, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: hasFalloff
       value: 1

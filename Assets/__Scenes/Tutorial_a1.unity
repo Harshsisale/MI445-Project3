@@ -209,13 +209,29 @@ PrefabInstance:
       propertyPath: m_UsedByEffector
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2969609443041952313, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3877253656231053652, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_Intensity
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_ShadowsEnabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_LightVolumeEnabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 6396102671642011913, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: hasFalloff
@@ -224,6 +240,10 @@ PrefabInstance:
     - target: {fileID: 6396102671642011913, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: isEverywhere
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6396102671642011913, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: outerDistance
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8734638343181106203, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Size.x
