@@ -11,6 +11,8 @@ public class SpaceInteractable : MonoBehaviour
     [TextArea]
     public string message = "You can't land here."; //Message if no level transition
     public LevelTransition levelTransition;
+    public PlanetLoader planetLoader;
+    [SerializeField] private string planetSceneName;
 
     [Header("Aura")]
     public GameObject aura;
@@ -79,12 +81,15 @@ public class SpaceInteractable : MonoBehaviour
 
     public void Interact(Typewriter typewriter)
     {
-        if (levelTransition != null)
+        if (planetLoader != null)
+            planetLoader.LoadPlanet(planetSceneName);
+        else if (levelTransition != null)
             levelTransition.loadLevel();
         else
             typewriter.showMessage(message);
 
-        if (journalEntry != null) UnlockEntry();
+        if (journalEntry != null)
+            UnlockEntry();
     }
 
     void UnlockEntry()
