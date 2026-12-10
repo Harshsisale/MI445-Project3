@@ -5,29 +5,22 @@ using static LightPost;
 
 public class CablePuzzleGroup : MonoBehaviour
 {
-
-    /// Set List of Cable Puzzles
-    [SerializeField] private List<CablePuzzle> puzzles = new List<CablePuzzle>();
-
-
-
+    [SerializeField] private int totalCount = 3;
 
     [Header("Events")]
     public UnityEvent onSolved;
     public UnityEvent onBroken;
+
     private int currentCount;
     private bool isSolved;
 
-
-
-
-    public void AddSolved()
+    public void AddCount()
     {
         currentCount++;
         CheckCount();
     }
 
-    public void RemoveSolved()
+    public void RemoveCount()
     {
         currentCount = Mathf.Max(0, currentCount - 1);
         CheckCount();
@@ -35,7 +28,7 @@ public class CablePuzzleGroup : MonoBehaviour
 
     private void CheckCount()
     {
-        bool reached = puzzles.Count > 0 && currentCount >= puzzles.Count;
+        bool reached = totalCount > 0 && currentCount >= totalCount;
         if (reached == isSolved) return;
 
         isSolved = reached;
@@ -43,4 +36,3 @@ public class CablePuzzleGroup : MonoBehaviour
         else onBroken?.Invoke();
     }
 }
-
