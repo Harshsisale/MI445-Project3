@@ -1112,7 +1112,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8706273598600887860, guid: 94677e2275df552439822350ba3ca112, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
-      value: Tutorial_a1
+      value: Space
       objectReference: {fileID: 0}
     - target: {fileID: 8719027777082754041, guid: 94677e2275df552439822350ba3ca112, type: 3}
       propertyPath: m_AnchorMax.y

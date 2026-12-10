@@ -278,7 +278,7 @@ SpriteRenderer:
   m_Size: {x: 8.77, y: 8.92}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!114 &608683122
@@ -294,6 +294,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxObject
   scroll: 0.6
+  drawNeighborCopies: 0
 --- !u!114 &643576538 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4857854903857498930, guid: f3d1294f225971c489993c862a722eb8, type: 3}
@@ -1146,7 +1147,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1363593678
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1846,6 +1847,8 @@ MonoBehaviour:
   interactionDistance: 2
   message: You can't land here.
   levelTransition: {fileID: 0}
+  planetLoader: {fileID: 0}
+  planetSceneName: 
   aura: {fileID: 2117599175}
   pulseSpeed: 3
   pulseSize: 5
