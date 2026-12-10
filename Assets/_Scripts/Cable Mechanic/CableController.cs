@@ -10,6 +10,7 @@ public class CableController : MonoBehaviour
     [SerializeField] private float interactRange = 1.5f;
     [SerializeField] private float cableGrabDistance = 0.5f;
     [SerializeField] private Transform cableOrigin;
+    [SerializeField] private int maxConnectionsPerPost = 2;
 
     [Header("Cable Look")]
     [SerializeField] private Material cableMaterial;
@@ -34,7 +35,7 @@ public class CableController : MonoBehaviour
     [SerializeField] private LayerMask obstacleLayers = ~0;
     private readonly RaycastHit2D[] obstacleHits = new RaycastHit2D[16];
 
-    /// Cable between two posts. A is outgoing end, B is incoming end
+    /// Cable between two posts
     private class Segment
     {
         public LightPost a;
@@ -66,18 +67,72 @@ public class CableController : MonoBehaviour
         UpdateHeldLine();
     }
 
+    /// Counts how many cables are connected to post
+    private int ConnectionCount(LightPost post)
+    {
+        int count = 0;
+        foreach (Segment s in lockedSegments)
+            if (s.a == post || s.b == post) count++;
+        return count;
+    }
+
+    /// returns post at other end of cable
+    private static LightPost OtherEnd(Segment s, LightPost post)
+    {
+        if (s.a == post) return s.b;
+        if (s.b == post) return s.a;
+        return null;
+    }
+
+    /// Finds cables linking two posts & returns in order
+    private List<Segment> FindPath(LightPost start, LightPost end)
+    {
+        Dictionary<LightPost, Segment> cameVia = new Dictionary<LightPost, Segment>();
+        Queue<LightPost> queue = new Queue<LightPost>();
+
+        cameVia[start] = null;
+        queue.Enqueue(start);
+
+        while (queue.Count > 0)
+        {
+            LightPost current = queue.Dequeue();
+            if (current == end) break;
+
+            foreach (Segment s in lockedSegments)
+            {
+                LightPost other = OtherEnd(s, current);
+                if (other == null || cameVia.ContainsKey(other)) continue;
+
+                cameVia[other] = s;
+                queue.Enqueue(other);
+            }
+        }
+
+        if (!cameVia.ContainsKey(end)) return null;
+
+        List<Segment> path = new List<Segment>();
+        LightPost p = end;
+        while (p != start)
+        {
+            Segment s = cameVia[p];
+            path.Add(s);
+            p = OtherEnd(s, p);
+        }
+        return path;
+    }
+
     /// Called when Interact pressed
     /// If not holding cable, picks up from nearest valid post. If holding cable, tries to lock to nearest valid post
     private void TryConnect()
     {
         if (heldFromPost == null)
         {
-            LightPost post = FindNearestPost(p => !HasOutgoing(p) && !IsLockedByPuzzle(p));
+            LightPost post = FindNearestPost(p => ConnectionCount(p) < maxConnectionsPerPost);
             if (post != null) StartHolding(post);
         }
         else
         {
-            LightPost post = FindNearestPost(p => p != heldFromPost && !HasIncoming(p) && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !IsLockedByPuzzle(p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && ConnectionCount(p) < maxConnectionsPerPost && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
             if (post != null) LockHeldCableTo(post);
         }
     }
@@ -97,45 +152,12 @@ public class CableController : MonoBehaviour
         {
             if (puzzle == null || puzzle.EndA == null || puzzle.EndB == null) continue;
 
-            List<Segment> chain = FindChain(puzzle.EndA, puzzle.EndB);
+            List<Segment> chain = FindPath(puzzle.EndA, puzzle.EndB);
             bool connected = chain != null;
 
             if (connected && !puzzle.IsSolved) StartCoroutine(FlashSegments(chain));
             puzzle.SetSolved(connected);
         }
-    }
-
-    /// Returns cables linking posts x and y
-    private List<Segment> FindChain(LightPost x, LightPost y)
-    {
-        return WalkChain(x, y) ?? WalkChain(y, x);
-    }
-
-    /// Follows outgoing cables & returns
-    private List<Segment> WalkChain(LightPost from, LightPost to)
-    {
-        List<Segment> path = new List<Segment>();
-        LightPost current = from;
-        int guard = lockedSegments.Count + 1;
-
-        while (current != null && current != to && guard-- > 0)
-        {
-            Segment next = GetOutgoingSegment(current);
-            if (next == null) return null;
-
-            path.Add(next);
-            current = next.b;
-        }
-
-        return current == to ? path : null;
-    }
-
-    /// Returns finished cable that starts at post
-    private Segment GetOutgoingSegment(LightPost post)
-    {
-        foreach (Segment s in lockedSegments)
-            if (s.a == post) return s;
-        return null;
     }
 
     /// Briefly flashes the given cables over flashDuration
@@ -173,14 +195,6 @@ public class CableController : MonoBehaviour
         }
     }
 
-    /// True if post is an End post of solved puzzle
-    private bool IsLockedByPuzzle(LightPost post)
-    {
-        foreach (CablePuzzle puzzle in CablePuzzle.All)
-            if (puzzle.IsSolved && (puzzle.EndA == post || puzzle.EndB == post)) return true;
-        return false;
-    }
-
     /// Locks currently held cable between posts, records as finished segment
     /// If post can still send out cable, player carries new cable. Otherwise player stops carrying
     private void LockHeldCableTo(LightPost post)
@@ -194,7 +208,7 @@ public class CableController : MonoBehaviour
 
         CheckPuzzles();
 
-        if (HasOutgoing(post) || post.Type == PostType.End || IsLockedByPuzzle(post))
+        if (ConnectionCount(post) >= maxConnectionsPerPost)
         {
             heldFromPost = null;
             heldLine = null;
@@ -289,42 +303,11 @@ public class CableController : MonoBehaviour
         return false;
     }
 
-    /// True if post already has one outgoing cable
-    private bool HasOutgoing(LightPost post)
-    {
-        foreach (Segment s in lockedSegments)
-            if (s.a == post) return true;
-        return false;
-    }
-
-    /// True if post already has one incoming cable
-    private bool HasIncoming(LightPost post)
-    {
-        foreach (Segment s in lockedSegments)
-            if (s.b == post) return true;
-        return false;
-    }
-
-    /// Follows post's outgoing cable, returns the post at the other end
-    private LightPost GetNext(LightPost post)
-    {
-        foreach (Segment s in lockedSegments)
-            if (s.a == post) return s.b;
-        return null;
-    }
 
     /// Checks if connecting cable will make loop
     private bool WouldCreateLoop(LightPost from, LightPost to)
     {
-        LightPost current = to;
-        int guard = lockedSegments.Count + 1;
-
-        while (current != null && guard-- > 0)
-        {
-            if (current == from) return true;
-            current = GetNext(current);
-        }
-        return false;
+        return FindPath(from, to) != null;
     }
 
     /// Checks if connecting cable crosses finished cable
