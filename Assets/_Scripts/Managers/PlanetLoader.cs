@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class PlanetLoader : MonoBehaviour
 {
     [SerializeField] private GameObject spaceGameplay;
-    [SerializeField] private SceneManagement pauseManager;
+    [SerializeField] private PauseManager pauseManager;
     [SerializeField] private FadeToBlack fadeToBlack;
 
     private Scene spaceScene;
@@ -21,9 +21,9 @@ public class PlanetLoader : MonoBehaviour
         if (isTransitioning || planetScene.isLoaded || Time.timeScale == 0f)
             return;
 
-        if (spaceGameplay == null || pauseManager == null)
+        if (spaceGameplay == null || pauseManager == null || fadeToBlack == null)
         {
-            Debug.LogError("PlanetLoader: Assign Space Gameplay and Pause Manager.", this);
+            Debug.LogError("PlanetLoader: Assign Space Gameplay, Pause Manager, and Fade To Black.", this);
             return;
         }
 
@@ -45,11 +45,10 @@ public class PlanetLoader : MonoBehaviour
         isTransitioning = true;
         bool pauseWasEnabled = pauseManager.enabled;
         pauseManager.enabled = false;
-        yield return fadeToBlack.Fadein();
-        spaceGameplay.SetActive(false);
-
         try
         {
+            yield return fadeToBlack.Fadein();
+            spaceGameplay.SetActive(false);
             yield return SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive);
             planetScene = SceneManager.GetSceneByName(sceneName);
 
@@ -77,7 +76,7 @@ public class PlanetLoader : MonoBehaviour
     // Called by a planet interaction or gameplay event when the player can leave.
     public void LeavePlanet()
     {
-        if (isTransitioning || !planetScene.isLoaded)
+        if (isTransitioning || !planetScene.isLoaded || Time.timeScale == 0f)
             return;
 
         StartCoroutine(LeavePlanetRoutine());
@@ -95,6 +94,8 @@ public class PlanetLoader : MonoBehaviour
             SceneManager.SetActiveScene(spaceScene);
             yield return SceneManager.UnloadSceneAsync(planetScene);
             planetScene = default;
+            spaceGameplay.SetActive(true);
+            yield return fadeToBlack.Fadeout();
         }
         finally
         {
@@ -105,7 +106,6 @@ public class PlanetLoader : MonoBehaviour
 
             pauseManager.enabled = pauseWasEnabled;
         }
-        yield return fadeToBlack.Fadeout();
     }
 
     private void RestoreSpace()
