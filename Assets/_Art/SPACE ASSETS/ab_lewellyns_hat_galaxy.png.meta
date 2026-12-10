@@ -1,0 +1,2459 @@
+fileFormatVersion: 2
+guid: 43d7a5b5671d75342817427ae64052cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5456717029836637780
+    second: ab_lewellyns_hat_galaxy_0
+  - first:
+      213: 8423326462728214964
+    second: ab_lewellyns_hat_galaxy_1
+  - first:
+      213: 7635913983714684474
+    second: ab_lewellyns_hat_galaxy_2
+  - first:
+      213: -2279530685146456137
+    second: ab_lewellyns_hat_galaxy_3
+  - first:
+      213: 3951417862344190120
+    second: ab_lewellyns_hat_galaxy_4
+  - first:
+      213: -2129495036374696813
+    second: ab_lewellyns_hat_galaxy_5
+  - first:
+      213: 2529814819210208478
+    second: ab_lewellyns_hat_galaxy_6
+  - first:
+      213: 1977854936773074906
+    second: ab_lewellyns_hat_galaxy_7
+  - first:
+      213: 4637786362798581844
+    second: ab_lewellyns_hat_galaxy_8
+  - first:
+      213: 8564720003961401527
+    second: ab_lewellyns_hat_galaxy_9
+  - first:
+      213: -260446935988361045
+    second: ab_lewellyns_hat_galaxy_10
+  - first:
+      213: -3282510832381227688
+    second: ab_lewellyns_hat_galaxy_11
+  - first:
+      213: -2346713470840700737
+    second: ab_lewellyns_hat_galaxy_12
+  - first:
+      213: -4936003096437183968
+    second: ab_lewellyns_hat_galaxy_13
+  - first:
+      213: -6685589250636812895
+    second: ab_lewellyns_hat_galaxy_14
+  - first:
+      213: -6607844155905329758
+    second: ab_lewellyns_hat_galaxy_15
+  - first:
+      213: 2361465904367623248
+    second: ab_lewellyns_hat_galaxy_16
+  - first:
+      213: 7453727759598759661
+    second: ab_lewellyns_hat_galaxy_17
+  - first:
+      213: 2712520715615641797
+    second: ab_lewellyns_hat_galaxy_18
+  - first:
+      213: -5832819842123996879
+    second: ab_lewellyns_hat_galaxy_19
+  - first:
+      213: -618288186412055683
+    second: ab_lewellyns_hat_galaxy_20
+  - first:
+      213: -4394531195846787472
+    second: ab_lewellyns_hat_galaxy_21
+  - first:
+      213: 3599206511332263358
+    second: ab_lewellyns_hat_galaxy_22
+  - first:
+      213: 6802788773060482093
+    second: ab_lewellyns_hat_galaxy_23
+  - first:
+      213: 4132744777459895042
+    second: ab_lewellyns_hat_galaxy_24
+  - first:
+      213: 3716355752001683527
+    second: ab_lewellyns_hat_galaxy_25
+  - first:
+      213: 5531576850257311061
+    second: ab_lewellyns_hat_galaxy_26
+  - first:
+      213: -3322675568841063926
+    second: ab_lewellyns_hat_galaxy_27
+  - first:
+      213: -6217583294175858817
+    second: ab_lewellyns_hat_galaxy_28
+  - first:
+      213: -393541548473219859
+    second: ab_lewellyns_hat_galaxy_29
+  - first:
+      213: -6169744137168442055
+    second: ab_lewellyns_hat_galaxy_30
+  - first:
+      213: -2857177555553104913
+    second: ab_lewellyns_hat_galaxy_31
+  - first:
+      213: 2666506971043260376
+    second: ab_lewellyns_hat_galaxy_32
+  - first:
+      213: 4369332759617514293
+    second: ab_lewellyns_hat_galaxy_33
+  - first:
+      213: -2949541978878164204
+    second: ab_lewellyns_hat_galaxy_34
+  - first:
+      213: -3107100071289417784
+    second: ab_lewellyns_hat_galaxy_35
+  - first:
+      213: 8599734757491429791
+    second: ab_lewellyns_hat_galaxy_36
+  - first:
+      213: -8191161225945929932
+    second: ab_lewellyns_hat_galaxy_37
+  - first:
+      213: 91946541258837319
+    second: ab_lewellyns_hat_galaxy_38
+  - first:
+      213: 3246026961778192482
+    second: ab_lewellyns_hat_galaxy_39
+  - first:
+      213: -784511686325717209
+    second: ab_lewellyns_hat_galaxy_40
+  - first:
+      213: -4145661100256622421
+    second: ab_lewellyns_hat_galaxy_41
+  - first:
+      213: -3512700998994963312
+    second: ab_lewellyns_hat_galaxy_42
+  - first:
+      213: 4587780127415989629
+    second: ab_lewellyns_hat_galaxy_43
+  - first:
+      213: -1209655722632266050
+    second: ab_lewellyns_hat_galaxy_44
+  - first:
+      213: -9185397809384314919
+    second: ab_lewellyns_hat_galaxy_45
+  - first:
+      213: -4782690658614720464
+    second: ab_lewellyns_hat_galaxy_46
+  - first:
+      213: 4600055452037902373
+    second: ab_lewellyns_hat_galaxy_47
+  - first:
+      213: 654832905711009177
+    second: ab_lewellyns_hat_galaxy_48
+  - first:
+      213: -2839351778259848731
+    second: ab_lewellyns_hat_galaxy_49
+  - first:
+      213: 3525012736916523325
+    second: ab_lewellyns_hat_galaxy_50
+  - first:
+      213: 6238300199129100389
+    second: ab_lewellyns_hat_galaxy_51
+  - first:
+      213: 2650065328041128898
+    second: ab_lewellyns_hat_galaxy_52
+  - first:
+      213: -6474266541765022976
+    second: ab_lewellyns_hat_galaxy_53
+  - first:
+      213: 1586444416869131089
+    second: ab_lewellyns_hat_galaxy_54
+  - first:
+      213: 7850684639257987246
+    second: ab_lewellyns_hat_galaxy_55
+  - first:
+      213: 2782036190356288788
+    second: ab_lewellyns_hat_galaxy_56
+  - first:
+      213: -6221450231038169380
+    second: ab_lewellyns_hat_galaxy_57
+  - first:
+      213: -8065934363025390722
+    second: ab_lewellyns_hat_galaxy_58
+  - first:
+      213: -7077657564110753851
+    second: ab_lewellyns_hat_galaxy_59
+  - first:
+      213: -3716741193095620005
+    second: ab_lewellyns_hat_galaxy_60
+  - first:
+      213: -1828733148325581677
+    second: ab_lewellyns_hat_galaxy_61
+  - first:
+      213: 8307456363495236844
+    second: ab_lewellyns_hat_galaxy_62
+  - first:
+      213: -1021496550228866255
+    second: ab_lewellyns_hat_galaxy_63
+  - first:
+      213: 2293944397851953613
+    second: ab_lewellyns_hat_galaxy_64
+  - first:
+      213: -4798519679738820672
+    second: ab_lewellyns_hat_galaxy_65
+  - first:
+      213: -2176752085321464451
+    second: ab_lewellyns_hat_galaxy_66
+  - first:
+      213: 9088635625569542112
+    second: ab_lewellyns_hat_galaxy_67
+  - first:
+      213: 8032842736480669253
+    second: ab_lewellyns_hat_galaxy_68
+  - first:
+      213: 5426562610730492793
+    second: ab_lewellyns_hat_galaxy_69
+  - first:
+      213: 7435274829400372333
+    second: ab_lewellyns_hat_galaxy_70
+  - first:
+      213: -6928038006243505120
+    second: ab_lewellyns_hat_galaxy_71
+  - first:
+      213: 1328753044579519478
+    second: ab_lewellyns_hat_galaxy_72
+  - first:
+      213: -8939805544442678037
+    second: ab_lewellyns_hat_galaxy_73
+  - first:
+      213: -901516141460789577
+    second: ab_lewellyns_hat_galaxy_74
+  - first:
+      213: -4172463338710757164
+    second: ab_lewellyns_hat_galaxy_75
+  - first:
+      213: -406917179262375484
+    second: ab_lewellyns_hat_galaxy_76
+  - first:
+      213: 6182105711390225378
+    second: ab_lewellyns_hat_galaxy_77
+  - first:
+      213: 1486341954685253074
+    second: ab_lewellyns_hat_galaxy_78
+  - first:
+      213: -7405563806995972433
+    second: ab_lewellyns_hat_galaxy_79
+  - first:
+      213: 4864877130004282429
+    second: ab_lewellyns_hat_galaxy_80
+  - first:
+      213: 6809187607439265222
+    second: ab_lewellyns_hat_galaxy_81
+  - first:
+      213: -4079429047935277335
+    second: ab_lewellyns_hat_galaxy_82
+  - first:
+      213: 8840112879696585345
+    second: ab_lewellyns_hat_galaxy_83
+  - first:
+      213: 8232446900154955370
+    second: ab_lewellyns_hat_galaxy_84
+  - first:
+      213: -6369309395864477417
+    second: ab_lewellyns_hat_galaxy_85
+  - first:
+      213: -9152910726941305276
+    second: ab_lewellyns_hat_galaxy_86
+  - first:
+      213: 1689371000065021535
+    second: ab_lewellyns_hat_galaxy_87
+  - first:
+      213: 5080952762378311003
+    second: ab_lewellyns_hat_galaxy_88
+  - first:
+      213: 2173912457149309845
+    second: ab_lewellyns_hat_galaxy_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_0
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1818
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca933c4b5c8d544b0800000000000000
+      internalID: -5456717029836637780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_1
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1711
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b910160acaa5e470800000000000000
+      internalID: 8423326462728214964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_2
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1515
+        width: 13
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e60c6bf4738f960800000000000000
+      internalID: 7635913983714684474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_3
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1639
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf1e395bea7d50e0800000000000000
+      internalID: -2279530685146456137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_4
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 1576
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8a82c3c9146d630800000000000000
+      internalID: 3951417862344190120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_5
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cbde50c838272e0800000000000000
+      internalID: -2129495036374696813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_6
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1513
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed42b8eac25bb1320800000000000000
+      internalID: 2529814819210208478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_7
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1519
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf9c9bf590c27b10800000000000000
+      internalID: 1977854936773074906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_8
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 565
+        width: 1107
+        height: 951
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458a2caff1abc5040800000000000000
+      internalID: 4637786362798581844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1507
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b03dcc377ffbd670800000000000000
+      internalID: 8564720003961401527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_10
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 1324
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8239144e4b26cf0800000000000000
+      internalID: -260446935988361045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_11
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1293
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d8b881acd2272d0800000000000000
+      internalID: -3282510832381227688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_12
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 1283
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb08aec188cce6fd0800000000000000
+      internalID: -2346713470840700737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_13
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1272
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a22aaf55bcf7bb0800000000000000
+      internalID: -4936003096437183968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_14
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1226
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad6f919ff30833a0800000000000000
+      internalID: -6685589250636812895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_15
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a53f1400c83c44a0800000000000000
+      internalID: -6607844155905329758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_16
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c570b7abc95c020800000000000000
+      internalID: 2361465904367623248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_17
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1157
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee2a53e7e5f07760800000000000000
+      internalID: 7453727759598759661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_18
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1142
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0a824283fc4a520800000000000000
+      internalID: 2712520715615641797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_19
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 1102
+        width: 81
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1316957d149ad0fa0800000000000000
+      internalID: -5832819842123996879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_20
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1105
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73c6189b266b67f0800000000000000
+      internalID: -618288186412055683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_21
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1112
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07efd2d192d7303c0800000000000000
+      internalID: -4394531195846787472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_22
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1096
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb58b3da043f2f130800000000000000
+      internalID: 3599206511332263358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_23
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1106
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24194ca85c586e50800000000000000
+      internalID: 6802788773060482093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_24
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1105
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b09d79a757a5930800000000000000
+      internalID: 4132744777459895042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_25
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1040
+        width: 109
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7404a09cdd5239330800000000000000
+      internalID: 3716355752001683527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_26
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1116
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557c5776db14cc40800000000000000
+      internalID: 5531576850257311061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_27
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1103
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a020c57ac2c73e1d0800000000000000
+      internalID: -3322675568841063926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_28
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1109
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fae35afe4b6b9a0800000000000000
+      internalID: -6217583294175858817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_29
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1109
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de485e6fb0cd98af0800000000000000
+      internalID: -393541548473219859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_30
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1097
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93da60d556aa06aa0800000000000000
+      internalID: -6169744137168442055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1067
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febc905b6244958d0800000000000000
+      internalID: -2857177555553104913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_32
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1053
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7e22066f5510520800000000000000
+      internalID: 2666506971043260376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_33
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1068
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53baa72cefcf2ac30800000000000000
+      internalID: 4369332759617514293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_34
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 1015
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4134dd2923f1117d0800000000000000
+      internalID: -2949541978878164204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_35
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1056
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf043182fc51e4d0800000000000000
+      internalID: -3107100071289417784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_36
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1035
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f915bd6d235685770800000000000000
+      internalID: 8599734757491429791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_37
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1049
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4372a8d7346235e80800000000000000
+      internalID: -8191161225945929932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_38
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1031
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d0f0264e8a64100800000000000000
+      internalID: 91946541258837319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_39
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1038
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2603124d2543c0d20800000000000000
+      internalID: 3246026961778192482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_40
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1043
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727b96e17cadc15f0800000000000000
+      internalID: -784511686325717209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_41
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1034
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba88c08a137a776c0800000000000000
+      internalID: -4145661100256622421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_42
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1022
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094deb07d01604fc0800000000000000
+      internalID: -3512700998994963312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_43
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1031
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75f93208b11baf30800000000000000
+      internalID: 4587780127415989629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_44
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 996
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe3cff7780763fe0800000000000000
+      internalID: -1209655722632266050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_45
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1019
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d72ff2db59e68080800000000000000
+      internalID: -9185397809384314919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_46
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1019
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038c0be8f2870adb0800000000000000
+      internalID: -4782690658614720464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_47
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 996
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52071ddbf0ea6df30800000000000000
+      internalID: 4600055452037902373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_48
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1001
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d342cee0f661900800000000000000
+      internalID: 654832905711009177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_49
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 995
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1b278e9989898d0800000000000000
+      internalID: -2839351778259848731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_50
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 985
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3903ac686c5be030800000000000000
+      internalID: 3525012736916523325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_51
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 971
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560b65baaf4e29650800000000000000
+      internalID: 6238300199129100389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_52
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 946
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3787d006ce6c420800000000000000
+      internalID: 2650065328041128898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_53
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 983
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b26e4e1e8c626a0800000000000000
+      internalID: -6474266541765022976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_54
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 959
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153e263bace240610800000000000000
+      internalID: 1586444416869131089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_55
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 923
+        width: 95
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8869ea51c33fc60800000000000000
+      internalID: 7850684639257987246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_56
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 954
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b77edc27cb9620800000000000000
+      internalID: 2782036190356288788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_57
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 960
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdea23f3af7f8a9a0800000000000000
+      internalID: -6221450231038169380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_58
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 937
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7341469e6b001090800000000000000
+      internalID: -8065934363025390722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_59
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 814
+        width: 63
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf6259c1fb17cd90800000000000000
+      internalID: -7077657564110753851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_60
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 941
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a5977b39b7b6cc0800000000000000
+      internalID: -3716741193095620005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_61
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 939
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c621104e80f96e0800000000000000
+      internalID: -1828733148325581677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_62
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 924
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4213d3c830a4370800000000000000
+      internalID: 8307456363495236844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_63
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 923
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b4258bc4ae2d1f0800000000000000
+      internalID: -1021496550228866255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_64
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 923
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc98678a64ab5df10800000000000000
+      internalID: 2293944397851953613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_65
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 931
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7427166cb386db0800000000000000
+      internalID: -4798519679738820672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_66
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 925
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75c256e28f9ac1e0800000000000000
+      internalID: -2176752085321464451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_67
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 906
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef5803a2f1512e70800000000000000
+      internalID: 9088635625569542112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_68
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 904
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ec184b8e36a7f60800000000000000
+      internalID: 8032842736480669253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_69
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 912
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973e10c71f50f4b40800000000000000
+      internalID: 5426562610730492793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_70
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 861
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64ffc540176f2760800000000000000
+      internalID: 7435274829400372333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_71
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 646
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c437fb32aaadf90800000000000000
+      internalID: -6928038006243505120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_72
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 605
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb8160aadda07210800000000000000
+      internalID: 1328753044579519478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_73
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 525
+        width: 159
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be43d62f83e6fe380800000000000000
+      internalID: -8939805544442678037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_74
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 573
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6e2f488db2d73f0800000000000000
+      internalID: -901516141460789577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_75
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 601
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d01ec933be6816c0800000000000000
+      internalID: -4172463338710757164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_76
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 603
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9ef0d3bf65a5af0800000000000000
+      internalID: -406917179262375484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_77
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 563
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3f35be3604bc550800000000000000
+      internalID: 6182105711390225378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_78
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 596
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d536cff12c80a410800000000000000
+      internalID: 1486341954685253074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_79
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 553
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faef38234f62a3990800000000000000
+      internalID: -7405563806995972433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_80
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 574
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cb3d979f3838340800000000000000
+      internalID: 4864877130004282429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_81
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 565
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc8666d081f7e50800000000000000
+      internalID: 6809187607439265222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_82
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 559
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6686705e4f267c0800000000000000
+      internalID: -4079429047935277335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_83
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 540
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182aba0c3d36eaa70800000000000000
+      internalID: 8840112879696585345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_84
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 535
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66700c96d68f3270800000000000000
+      internalID: 8232446900154955370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_85
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 555
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711a0fab9daab97a0800000000000000
+      internalID: -6369309395864477417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_86
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 495
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4461dc320345af080800000000000000
+      internalID: -9152910726941305276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_87
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 549
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56d8b059f9d17710800000000000000
+      internalID: 1689371000065021535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 545
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55591a0e9b238640800000000000000
+      internalID: 5080952762378311003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ab_lewellyns_hat_galaxy_89
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5936e25acd94b2e10800000000000000
+      internalID: 2173912457149309845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ab_lewellyns_hat_galaxy_0: -5456717029836637780
+      ab_lewellyns_hat_galaxy_1: 8423326462728214964
+      ab_lewellyns_hat_galaxy_10: -260446935988361045
+      ab_lewellyns_hat_galaxy_11: -3282510832381227688
+      ab_lewellyns_hat_galaxy_12: -2346713470840700737
+      ab_lewellyns_hat_galaxy_13: -4936003096437183968
+      ab_lewellyns_hat_galaxy_14: -6685589250636812895
+      ab_lewellyns_hat_galaxy_15: -6607844155905329758
+      ab_lewellyns_hat_galaxy_16: 2361465904367623248
+      ab_lewellyns_hat_galaxy_17: 7453727759598759661
+      ab_lewellyns_hat_galaxy_18: 2712520715615641797
+      ab_lewellyns_hat_galaxy_19: -5832819842123996879
+      ab_lewellyns_hat_galaxy_2: 7635913983714684474
+      ab_lewellyns_hat_galaxy_20: -618288186412055683
+      ab_lewellyns_hat_galaxy_21: -4394531195846787472
+      ab_lewellyns_hat_galaxy_22: 3599206511332263358
+      ab_lewellyns_hat_galaxy_23: 6802788773060482093
+      ab_lewellyns_hat_galaxy_24: 4132744777459895042
+      ab_lewellyns_hat_galaxy_25: 3716355752001683527
+      ab_lewellyns_hat_galaxy_26: 5531576850257311061
+      ab_lewellyns_hat_galaxy_27: -3322675568841063926
+      ab_lewellyns_hat_galaxy_28: -6217583294175858817
+      ab_lewellyns_hat_galaxy_29: -393541548473219859
+      ab_lewellyns_hat_galaxy_3: -2279530685146456137
+      ab_lewellyns_hat_galaxy_30: -6169744137168442055
+      ab_lewellyns_hat_galaxy_31: -2857177555553104913
+      ab_lewellyns_hat_galaxy_32: 2666506971043260376
+      ab_lewellyns_hat_galaxy_33: 4369332759617514293
+      ab_lewellyns_hat_galaxy_34: -2949541978878164204
+      ab_lewellyns_hat_galaxy_35: -3107100071289417784
+      ab_lewellyns_hat_galaxy_36: 8599734757491429791
+      ab_lewellyns_hat_galaxy_37: -8191161225945929932
+      ab_lewellyns_hat_galaxy_38: 91946541258837319
+      ab_lewellyns_hat_galaxy_39: 3246026961778192482
+      ab_lewellyns_hat_galaxy_4: 3951417862344190120
+      ab_lewellyns_hat_galaxy_40: -784511686325717209
+      ab_lewellyns_hat_galaxy_41: -4145661100256622421
+      ab_lewellyns_hat_galaxy_42: -3512700998994963312
+      ab_lewellyns_hat_galaxy_43: 4587780127415989629
+      ab_lewellyns_hat_galaxy_44: -1209655722632266050
+      ab_lewellyns_hat_galaxy_45: -9185397809384314919
+      ab_lewellyns_hat_galaxy_46: -4782690658614720464
+      ab_lewellyns_hat_galaxy_47: 4600055452037902373
+      ab_lewellyns_hat_galaxy_48: 654832905711009177
+      ab_lewellyns_hat_galaxy_49: -2839351778259848731
+      ab_lewellyns_hat_galaxy_5: -2129495036374696813
+      ab_lewellyns_hat_galaxy_50: 3525012736916523325
+      ab_lewellyns_hat_galaxy_51: 6238300199129100389
+      ab_lewellyns_hat_galaxy_52: 2650065328041128898
+      ab_lewellyns_hat_galaxy_53: -6474266541765022976
+      ab_lewellyns_hat_galaxy_54: 1586444416869131089
+      ab_lewellyns_hat_galaxy_55: 7850684639257987246
+      ab_lewellyns_hat_galaxy_56: 2782036190356288788
+      ab_lewellyns_hat_galaxy_57: -6221450231038169380
+      ab_lewellyns_hat_galaxy_58: -8065934363025390722
+      ab_lewellyns_hat_galaxy_59: -7077657564110753851
+      ab_lewellyns_hat_galaxy_6: 2529814819210208478
+      ab_lewellyns_hat_galaxy_60: -3716741193095620005
+      ab_lewellyns_hat_galaxy_61: -1828733148325581677
+      ab_lewellyns_hat_galaxy_62: 8307456363495236844
+      ab_lewellyns_hat_galaxy_63: -1021496550228866255
+      ab_lewellyns_hat_galaxy_64: 2293944397851953613
+      ab_lewellyns_hat_galaxy_65: -4798519679738820672
+      ab_lewellyns_hat_galaxy_66: -2176752085321464451
+      ab_lewellyns_hat_galaxy_67: 9088635625569542112
+      ab_lewellyns_hat_galaxy_68: 8032842736480669253
+      ab_lewellyns_hat_galaxy_69: 5426562610730492793
+      ab_lewellyns_hat_galaxy_7: 1977854936773074906
+      ab_lewellyns_hat_galaxy_70: 7435274829400372333
+      ab_lewellyns_hat_galaxy_71: -6928038006243505120
+      ab_lewellyns_hat_galaxy_72: 1328753044579519478
+      ab_lewellyns_hat_galaxy_73: -8939805544442678037
+      ab_lewellyns_hat_galaxy_74: -901516141460789577
+      ab_lewellyns_hat_galaxy_75: -4172463338710757164
+      ab_lewellyns_hat_galaxy_76: -406917179262375484
+      ab_lewellyns_hat_galaxy_77: 6182105711390225378
+      ab_lewellyns_hat_galaxy_78: 1486341954685253074
+      ab_lewellyns_hat_galaxy_79: -7405563806995972433
+      ab_lewellyns_hat_galaxy_8: 4637786362798581844
+      ab_lewellyns_hat_galaxy_80: 4864877130004282429
+      ab_lewellyns_hat_galaxy_81: 6809187607439265222
+      ab_lewellyns_hat_galaxy_82: -4079429047935277335
+      ab_lewellyns_hat_galaxy_83: 8840112879696585345
+      ab_lewellyns_hat_galaxy_84: 8232446900154955370
+      ab_lewellyns_hat_galaxy_85: -6369309395864477417
+      ab_lewellyns_hat_galaxy_86: -9152910726941305276
+      ab_lewellyns_hat_galaxy_87: 1689371000065021535
+      ab_lewellyns_hat_galaxy_88: 5080952762378311003
+      ab_lewellyns_hat_galaxy_89: 2173912457149309845
+      ab_lewellyns_hat_galaxy_9: 8564720003961401527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
