@@ -93,7 +93,7 @@ Material:
     - _QueueOffset: 0
     - _ZWrite: 0
     m_Colors:
-    - _Color: {r: 0.57400143, g: 0.50709856, b: 1.1245282, a: 1}
+    - _Color: {r: 0.8132667, g: 0.8064912, b: 0.8705506, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
