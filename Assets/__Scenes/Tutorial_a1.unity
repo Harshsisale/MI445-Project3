@@ -779,6 +779,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5072260226072689484, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.1091
@@ -20021,6 +20025,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_Name
       value: UI Canvas
       objectReference: {fileID: 0}
@@ -20105,7 +20113,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5605926351247679361, guid: f3d1294f225971c489993c862a722eb8, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f3d1294f225971c489993c862a722eb8, type: 3}
