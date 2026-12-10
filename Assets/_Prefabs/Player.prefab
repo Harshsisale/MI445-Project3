@@ -598,16 +598,23 @@ MonoBehaviour:
   interactRange: 1
   cableGrabDistance: 0.5
   cableOrigin: {fileID: 3506885399615307587}
+  maxConnectionsPerPost: 2
   cableMaterial: {fileID: 0}
   cableWidth: 0.3
-  cableColor: {r: 0.34901965, g: 0.81017685, b: 1, a: 1}
   sortingOrder: 10
   sortingLayerName: Player
   emitLight: 1
-  lightColor: {r: 0.45, g: 0.35, b: 1, a: 1}
   lightIntensity: 4
   lightFalloffSize: 2
   lightFalloffStrength: 0.5
+  whiteColor: {r: 1, g: 1, b: 1, a: 1}
+  redColor: {r: 1, g: 0.25, b: 0.25, a: 1}
+  blueColor: {r: 0.34901965, g: 0.83342326, b: 1, a: 1}
+  greenColor: {r: 0.3, g: 1, b: 0.45, a: 1}
+  flashColor: {r: 1, g: 1, b: 1, a: 1}
+  flashDuration: 0.8
+  flashIntensityMultiplier: 3
+  flashFalloffMultiplier: 2
   obstacleLayers:
     serializedVersion: 2
     m_Bits: 4294967295

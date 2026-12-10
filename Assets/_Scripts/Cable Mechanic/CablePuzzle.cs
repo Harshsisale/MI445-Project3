@@ -44,5 +44,7 @@ public class CablePuzzle : MonoBehaviour
             Debug.LogWarning($"{name}: End A ({endA.name}) is not set to PostType.End", this);
         if (endB != null && endB.Type != PostType.End)
             Debug.LogWarning($"{name}: End B ({endB.name}) is not set to PostType.End", this);
+        if (endA != null && endB != null && endA.ColorType != endB.ColorType)
+            Debug.LogWarning($"{name}: End A and End B are different colors", this);
     }
 }

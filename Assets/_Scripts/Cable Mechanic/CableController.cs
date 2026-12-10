@@ -15,16 +15,20 @@ public class CableController : MonoBehaviour
     [Header("Cable Look")]
     [SerializeField] private Material cableMaterial;
     [SerializeField] private float cableWidth = 0.08f;
-    [SerializeField] private Color cableColor = new Color(0.45f, 0.35f, 1f, 1f);
     [SerializeField] private int sortingOrder = 10;
     [SerializeField] private string sortingLayerName = "Player";
 
     [Header("Cable Light")]
     [SerializeField] private bool emitLight = true;
-    [SerializeField] private Color lightColor = new Color(0.45f, 0.35f, 1f, 1f);
     [SerializeField] private float lightIntensity = 1f;
     [SerializeField] private float lightFalloffSize = 1.5f;
     [SerializeField][Range(0f, 1f)] private float lightFalloffStrength = 0.5f;
+
+    [Header("Post Colors")]
+    [SerializeField] private Color whiteColor = Color.white;
+    [SerializeField] private Color redColor = new Color(1f, 0.25f, 0.25f, 1f);
+    [SerializeField] private Color blueColor = new Color(0.45f, 0.35f, 1f, 1f);
+    [SerializeField] private Color greenColor = new Color(0.3f, 1f, 0.45f, 1f);
 
     [Header("Puzzle Flash")]
     [SerializeField] private Color flashColor = Color.white;
@@ -42,6 +46,7 @@ public class CableController : MonoBehaviour
         public LightPost b;
         public LineRenderer line;
         public Light2D light;
+        public Color color;
     }
 
     private readonly List<Segment> lockedSegments = new List<Segment>();
@@ -132,7 +137,7 @@ public class CableController : MonoBehaviour
         }
         else
         {
-            LightPost post = FindNearestPost(p => p != heldFromPost && ConnectionCount(p) < maxConnectionsPerPost && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
+            LightPost post = FindNearestPost(p => p != heldFromPost && p.ColorType == heldFromPost.ColorType && ConnectionCount(p) < maxConnectionsPerPost && !WouldCreateLoop(heldFromPost, p) && !CrossesLockedCable(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p) && !HitsObstacle(heldFromPost.AnchorPosition, p.AnchorPosition, heldFromPost, p));
             if (post != null) LockHeldCableTo(post);
         }
     }
@@ -141,7 +146,7 @@ public class CableController : MonoBehaviour
     private void StartHolding(LightPost post)
     {
         heldFromPost = post;
-        heldLine = CreateLine(out heldLight);
+        heldLine = CreateLine(ColorFor(post.ColorType), out heldLight);
         post.SetConnected(true);
     }
 
@@ -157,6 +162,18 @@ public class CableController : MonoBehaviour
 
             if (connected && !puzzle.IsSolved) StartCoroutine(FlashSegments(chain));
             puzzle.SetSolved(connected);
+        }
+    }
+
+    /// Returns color for post
+    private Color ColorFor(PostColor c)
+    {
+        switch (c)
+        {
+            case PostColor.Red: return redColor;
+            case PostColor.Blue: return blueColor;
+            case PostColor.Green: return greenColor;
+            default: return whiteColor;
         }
     }
 
@@ -183,7 +200,7 @@ public class CableController : MonoBehaviour
         {
             if (s.line == null) continue;
 
-            Color c = Color.Lerp(cableColor, flashColor, strength);
+            Color c = Color.Lerp(s.color, flashColor, strength);
             s.line.startColor = c;
             s.line.endColor = c;
 
@@ -203,7 +220,14 @@ public class CableController : MonoBehaviour
         heldLine.SetPosition(1, post.AnchorPosition);
         UpdateLightShape(heldLight, heldFromPost.AnchorPosition, post.AnchorPosition);
 
-        lockedSegments.Add(new Segment { a = heldFromPost, b = post, line = heldLine, light = heldLight });
+        lockedSegments.Add(new Segment
+        {
+            a = heldFromPost,
+            b = post,
+            line = heldLine,
+            light = heldLight,
+            color = ColorFor(heldFromPost.ColorType)
+        });
         post.SetConnected(true);
 
         CheckPuzzles();
@@ -217,7 +241,7 @@ public class CableController : MonoBehaviour
         else
         {
             heldFromPost = post;
-            heldLine = CreateLine(out heldLight);
+            heldLine = CreateLine(ColorFor(post.ColorType), out heldLight);
         }
     }
 
@@ -393,7 +417,7 @@ public class CableController : MonoBehaviour
     }
 
     /// Creates new cable GameObject with LineRenderer 
-    private LineRenderer CreateLine(out Light2D light)
+    private LineRenderer CreateLine(Color color, out Light2D light)
     {
         GameObject go = new GameObject("CableSegment");
         LineRenderer lr = go.AddComponent<LineRenderer>();
@@ -405,24 +429,24 @@ public class CableController : MonoBehaviour
         lr.numCornerVertices = 4;
         lr.numCapVertices = 4;
         lr.sharedMaterial = runtimeMaterial;
-        lr.startColor = cableColor;
-        lr.endColor = cableColor;
+        lr.startColor = color;
+        lr.endColor = color;
         lr.sortingLayerName = sortingLayerName;
         lr.sortingOrder = sortingOrder;
 
-        light = emitLight ? CreateLight(go.transform) : null;
+        light = emitLight ? CreateLight(go.transform, color) : null;
         return lr;
     }
 
     /// Creates freeform Light2D as child of given cable object
-    private Light2D CreateLight(Transform parent)
+    private Light2D CreateLight(Transform parent, Color color)
     {
         GameObject go = new GameObject("CableLight");
         go.transform.SetParent(parent, false);
 
         Light2D l = go.AddComponent<Light2D>();
         l.lightType = Light2D.LightType.Freeform;
-        l.color = lightColor;
+        l.color = color;
         l.intensity = lightIntensity;
         l.shapeLightFalloffSize = lightFalloffSize;
         l.falloffIntensity = lightFalloffStrength;
