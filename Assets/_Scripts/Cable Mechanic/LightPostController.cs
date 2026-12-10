@@ -14,13 +14,13 @@ public class LightPostController : MonoBehaviour
 
     public void ActivateLight()
     {
-        lightPost.enabled = true;
-        glowObject.SetActive(true);
+        if (lightPost) lightPost.enabled = true;
+        if (glowObject) glowObject.SetActive(true);
     }
 
     public void DeactivateLight()
     {
-        lightPost.enabled = false;
-        glowObject.SetActive(false);
+        if (lightPost) lightPost.enabled = false;
+        if (glowObject) glowObject.SetActive(false);
     }
 }
