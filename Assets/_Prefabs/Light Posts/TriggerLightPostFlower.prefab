@@ -330,6 +330,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5942908876088149955, guid: f39ee098d1f583a4bb1c03d7ac282b78, type: 3}
+      propertyPath: triggerTags.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5942908876088149955, guid: f39ee098d1f583a4bb1c03d7ac282b78, type: 3}
+      propertyPath: 'triggerTags.Array.data[1]'
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 5942908876088149955, guid: f39ee098d1f583a4bb1c03d7ac282b78, type: 3}
       propertyPath: onLeft.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}

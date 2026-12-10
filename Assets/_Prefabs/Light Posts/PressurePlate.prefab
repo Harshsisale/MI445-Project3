@@ -154,9 +154,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PressurePlate
   triggerTags:
   - Player
+  - Enemy
   onPressed:
     m_PersistentCalls:
       m_Calls: []
   onLeft:
     m_PersistentCalls:
       m_Calls: []
+  triggerCount: 0
