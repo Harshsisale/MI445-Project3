@@ -21,7 +21,7 @@ EditorBuildSettings:
     path: Assets/__Scenes/HarshTesting/additve_test.unity
     guid: 65f2745d99719714d8d79b5cf842202f
   - enabled: 1
-    path: Assets/__Scenes/Tutorial_a1.unity
+    path: Assets/__Scenes/Tutorial_b1.unity
     guid: 587019e7a9c3dda4fb07c2a8ab15f368
   - enabled: 1
     path: Assets/__Scenes/Tutorial_a2.unity
