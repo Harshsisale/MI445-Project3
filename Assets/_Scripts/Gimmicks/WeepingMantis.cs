@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 [RequireComponent(typeof(RangeDetector), typeof(LightSensor))]
@@ -7,7 +6,6 @@ public class WeepingMantis : MonoBehaviour
     //[SerializeField] Transform player;
     //[SerializeField] LayerMask obstacleLayers;
     [SerializeField] float speed = 3f;
-    [SerializeField] SceneManagement sceneManagement;
     [SerializeField] FadeToBlack fadeout;
 
     LightSensor sensor;
@@ -20,11 +18,27 @@ public class WeepingMantis : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         rangeDetector = GetComponent<RangeDetector>();
 
-        sceneManagement = FindAnyObjectByType<SceneManagement>();
+        if (fadeout == null)
+        {
+            foreach (FadeToBlack candidate in FindObjectsByType<FadeToBlack>())
+            {
+                if (candidate.gameObject.scene == gameObject.scene)
+                {
+                    fadeout = candidate;
+                    break;
+                }
+            }
+        }
     }
 
     void FixedUpdate()
     {
+        if (fadeout != null && fadeout.IsRespawning)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
         sensor.DetectLight();
         bool inRange = rangeDetector.CheckRange();
 
@@ -42,7 +56,16 @@ public class WeepingMantis : MonoBehaviour
     {
         if (coll.gameObject.CompareTag("Player"))
         {
-            sceneManagement.ReloadActiveScene();
+            TopDownPlayerController player = coll.gameObject.GetComponentInParent<TopDownPlayerController>();
+            if (player == null) return;
+
+            if (fadeout == null)
+            {
+                Debug.LogError("Weeping Mantis requires a FadeToBlack component in its scene.", this);
+                return;
+            }
+
+            fadeout.Respawn(player);
         }
     }
 }
