@@ -237,13 +237,17 @@ PrefabInstance:
       propertyPath: m_UsedByEffector
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3500546480161330114, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3877253656231053652, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_Intensity
-      value: 0.1
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_ShadowsEnabled
@@ -259,7 +263,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: m_PointLightOuterRadius
-      value: 50
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[2]'
+      value: -1009593951
+      objectReference: {fileID: 0}
+    - target: {fileID: 4074277204415888387, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[3]'
+      value: 897947069
       objectReference: {fileID: 0}
     - target: {fileID: 5885545140597845335, guid: 1104ba040e5fd8841b975659d18af2cc, type: 3}
       propertyPath: walkSpeed
