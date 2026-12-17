@@ -15,6 +15,7 @@ public class RadioManager : MonoBehaviour
     [SerializeField][Range(0f, 1f)] private float listenVolume = 0.7f;
     [SerializeField] private int startingStation = 0;
     [SerializeField] private AudioMixerGroup outputGroup;
+    [SerializeField] private float fadeDuration = 0.5f;
 
     public int CurrentIdx { get; private set; }
     public Station CurrentStation => (stations != null && stations.Length > 0) ? stations[CurrentIdx] : null;
@@ -57,6 +58,14 @@ public class RadioManager : MonoBehaviour
 
         if (InputManager.navigateRightPressed) NextStation();
         else if (InputManager.navigateLeftPressed) PreviousStation();
+
+        float step = fadeDuration > 0f ? listenVolume / fadeDuration * Time.unscaledDeltaTime : float.MaxValue;
+
+        for (int i = 0; i < sources.Length; i++)
+        {
+            float target = (i == CurrentIdx) ? listenVolume : 0f;
+            sources[i].volume = Mathf.MoveTowards(sources[i].volume, target, step);
+        }
     }
 
     void OnEnable()
@@ -88,7 +97,6 @@ public class RadioManager : MonoBehaviour
         if (idx == CurrentIdx) return;
 
         CurrentIdx = idx;
-        ApplyVolumes();
         StationChanged?.Invoke(CurrentIdx, stations[CurrentIdx]);
     }
 
