@@ -91,8 +91,7 @@ public class ShipInteractionController : MonoBehaviour
         messageSource = null;
 
         // Remember which object owns the dialogue message.
-        if (currentTarget.levelTransition == null &&
-            currentTarget.planetLoader == null)
+        if (currentTarget.ShowsInteractionMessage)
         {
             messageSource = currentTarget;
         }

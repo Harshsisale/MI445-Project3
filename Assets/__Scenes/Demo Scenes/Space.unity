@@ -2896,6 +2896,7 @@ MonoBehaviour:
   spaceGameplay: {fileID: 769312884}
   pauseManager: {fileID: 112146013}
   fadeToBlack: {fileID: 188257593}
+  gameSession: {fileID: 1109576987}
 --- !u!114 &188257593
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7132,6 +7133,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1109576986}
+  - component: {fileID: 1109576987}
   m_Layer: 0
   m_Name: GameSession
   m_TagString: Untagged
@@ -7139,6 +7141,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &1109576987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1109576985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a55038e2971947bfb39ac2bc6c40cd88, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::GameSession
+  clearedPlanets: []
 --- !u!4 &1109576986
 Transform:
   m_ObjectHideFlags: 0
