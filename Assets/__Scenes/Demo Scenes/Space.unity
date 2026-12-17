@@ -6935,7 +6935,7 @@ MonoBehaviour:
   message: You can't land here.
   levelTransition: {fileID: 0}
   planetLoader: {fileID: 188257592}
-  planetSceneName: Tutorial_a1
+  planetSceneName: Tutorial_b1
   aura: {fileID: 1449309885}
   pulseSpeed: 3
   pulseSize: 5
@@ -11812,7 +11812,7 @@ MonoBehaviour:
   message: You can't land here.
   levelTransition: {fileID: 0}
   planetLoader: {fileID: 188257592}
-  planetSceneName: Tutorial_a2
+  planetSceneName: Treah_b1
   aura: {fileID: 1907000005}
   pulseSpeed: 3
   pulseSize: 5
