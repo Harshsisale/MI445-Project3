@@ -14,6 +14,10 @@ public class SpaceInteractable : MonoBehaviour
     public PlanetLoader planetLoader;
     [SerializeField] private string planetSceneName;
 
+    public bool ShowsInteractionMessage => planetLoader != null
+        ? planetLoader.IsPlanetCleared(planetSceneName)
+        : levelTransition == null;
+
     [Header("Aura")]
     public GameObject aura;
     public float pulseSpeed = 3f;
@@ -82,7 +86,12 @@ public class SpaceInteractable : MonoBehaviour
     public void Interact(Typewriter typewriter)
     {
         if (planetLoader != null)
-            planetLoader.LoadPlanet(planetSceneName);
+        {
+            if (planetLoader.IsPlanetCleared(planetSceneName))
+                typewriter.showMessage("I've already lit up this planet...");
+            else
+                planetLoader.LoadPlanet(planetSceneName);
+        }
         else if (levelTransition != null)
             levelTransition.loadLevel();
         else

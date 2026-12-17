@@ -6,6 +6,7 @@ public class PlanetLoader : MonoBehaviour
     [SerializeField] private GameObject spaceGameplay;
     [SerializeField] private PauseManager pauseManager;
     [SerializeField] private FadeToBlack fadeToBlack;
+    [SerializeField] private GameSession gameSession;
 
     private Scene spaceScene;
     private Scene planetScene;
@@ -14,11 +15,21 @@ public class PlanetLoader : MonoBehaviour
     private void Awake()
     {
         spaceScene = gameObject.scene;
+        if (gameSession == null)
+            gameSession = GetComponentInParent<GameSession>();
+    }
+
+    public bool IsPlanetCleared(string sceneName)
+    {
+        return gameSession != null && gameSession.IsPlanetCleared(sceneName);
     }
 
     public void LoadPlanet(string sceneName)
     {
         if (isTransitioning || planetScene.isLoaded || Time.timeScale == 0f)
+            return;
+
+        if (IsPlanetCleared(sceneName))
             return;
 
         if (spaceGameplay == null || pauseManager == null || fadeToBlack == null)
@@ -85,6 +96,7 @@ public class PlanetLoader : MonoBehaviour
     private IEnumerator LeavePlanetRoutine()
     {
         isTransitioning = true;
+        string departingSceneName = planetScene.name;
         
         bool pauseWasEnabled = pauseManager.enabled;
         pauseManager.enabled = false;
@@ -92,7 +104,10 @@ public class PlanetLoader : MonoBehaviour
         {
             yield return fadeToBlack.Fadein();
             SceneManager.SetActiveScene(spaceScene);
-            yield return SceneManager.UnloadSceneAsync(planetScene);
+            AsyncOperation unloadOperation = SceneManager.UnloadSceneAsync(planetScene);
+            yield return unloadOperation;
+            if (unloadOperation != null && !planetScene.isLoaded && gameSession != null)
+                gameSession.MarkPlanetCleared(departingSceneName);
             planetScene = default;
             spaceGameplay.SetActive(true);
             yield return fadeToBlack.Fadeout();
