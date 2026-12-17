@@ -151,8 +151,10 @@ public class CableController : MonoBehaviour
     }
 
     /// Checks every puzzle against current cables.
-    private void CheckPuzzles()
+    private bool CheckPuzzles()
     {
+        bool anySolvedNow = false;
+
         foreach (CablePuzzle puzzle in new List<CablePuzzle>(CablePuzzle.All))
         {
             if (puzzle == null || puzzle.EndA == null || puzzle.EndB == null) continue;
@@ -160,9 +162,15 @@ public class CableController : MonoBehaviour
             List<Segment> chain = FindPath(puzzle.EndA, puzzle.EndB);
             bool connected = chain != null;
 
-            if (connected && !puzzle.IsSolved) StartCoroutine(FlashSegments(chain));
+            if (connected && !puzzle.IsSolved)
+            {
+                anySolvedNow = true;
+                StartCoroutine(FlashSegments(chain));
+            }
             puzzle.SetSolved(connected);
         }
+
+        return anySolvedNow;
     }
 
     /// Returns color for post
@@ -230,9 +238,9 @@ public class CableController : MonoBehaviour
         });
         post.SetConnected(true);
 
-        CheckPuzzles();
+        bool completedPuzzle = CheckPuzzles();
 
-        if (ConnectionCount(post) >= maxConnectionsPerPost)
+        if (completedPuzzle || ConnectionCount(post) >= maxConnectionsPerPost)
         {
             heldFromPost = null;
             heldLine = null;
