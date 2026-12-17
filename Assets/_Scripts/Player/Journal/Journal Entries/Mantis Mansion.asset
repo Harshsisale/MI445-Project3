@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 063ec802f59239246bc8a1d3f5598841, type: 3}
-  m_Name: Entry 2
+  m_Name: Mantis Mansion
   m_EditorClassIdentifier: Assembly-CSharp::JournalEntry
-  entryTitle: Charmander
-  entryData: A fire type pokemon
-  entryImage: {fileID: -1509525088455390036, guid: 56fd7cc1f4bb0fb42bfa7b926cacc821, type: 3}
+  entryTitle: Mantis Mansion
+  entryData: The Darkness had brought the mantis statues in this place to life. \nWho would choose to have these creepy things as decoration...?
+  entryImage: {fileID: 21300000, guid: 0fb063610e261bf4ea6439eb0462b5aa, type: 3}
+  unlockOnAwake: 0
   isUnlocked: 1

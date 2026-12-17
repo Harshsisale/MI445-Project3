@@ -177,6 +177,9 @@ MonoBehaviour:
   - name: KeybindPage
     gameObject: {fileID: 0}
     firstSelected: {fileID: 0}
+  - name: AudioPage
+    gameObject: {fileID: 0}
+    firstSelected: {fileID: 0}
   mainPageName: PausePage
 --- !u!1 &3881793642657423219
 GameObject:
@@ -256,8 +259,105 @@ Transform:
   - {fileID: 3907237087453669983}
   - {fileID: 6887446101067077489}
   - {fileID: 5952258789780414516}
+  - {fileID: 923328958833815443}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5610330893819356305
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 923328958833815443}
+  - component: {fileID: 6369834554380366198}
+  - component: {fileID: 5589518870958238106}
+  m_Layer: 0
+  m_Name: SpaceBoundsManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &923328958833815443
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5610330893819356305}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 14698976898819845}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6369834554380366198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5610330893819356305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611a72af77297f04fb74192296b400f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceBounds
+  worldSize: {x: 500, y: 500}
+  target: {fileID: 0}
+  moveWithTarget:
+  - {fileID: 0}
+  cinemachineVirtualCamera: {fileID: 0}
+--- !u!61 &5589518870958238106
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5610330893819356305}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 500, y: 500}
+  m_EdgeRadius: 0
 --- !u!1 &7262276461563763484
 GameObject:
   m_ObjectHideFlags: 0
@@ -304,11 +404,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::JournalManager
   journal: {fileID: 0}
   entries:
+  - {fileID: 11400000, guid: 886364f45d30893419d96d111e4e0a51, type: 2}
+  - {fileID: 11400000, guid: b59a19bfb42a7fa46ac41ce63fe71863, type: 2}
+  - {fileID: 11400000, guid: dd0927d68a9ac6d4a998718831f069a4, type: 2}
+  - {fileID: 11400000, guid: 776301074f89b0d42b52f94f1932c1a3, type: 2}
+  - {fileID: 11400000, guid: f04c91fccb1219246b2daa2ddc0393b7, type: 2}
+  - {fileID: 11400000, guid: c1a1b88a40af51c45a5cc8580b0680af, type: 2}
   - {fileID: 11400000, guid: dc8b000a7e587b844b4e5b9388d1180a, type: 2}
   - {fileID: 11400000, guid: 553e290904f1f0c4c954fb2f6cdfe67b, type: 2}
-  - {fileID: 11400000, guid: 776301074f89b0d42b52f94f1932c1a3, type: 2}
   - {fileID: 11400000, guid: 0f12f1a4e4de0d341929df9c8b706b07, type: 2}
-  - {fileID: 11400000, guid: c1a1b88a40af51c45a5cc8580b0680af, type: 2}
   activeEntryIdx: 0
   entryImage: {fileID: 0}
   entryTitleText: {fileID: 0}

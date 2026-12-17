@@ -27,16 +27,6 @@
                     "priority": 0
                 },
                 {
-                    "name": "Dash",
-                    "type": "Button",
-                    "id": "0e90cce0-5ed1-4cf3-ba85-3243eb22b12d",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
                     "name": "Propel",
                     "type": "Button",
                     "id": "d81ddb10-652a-48dc-b52a-f66a04be4e5d",
@@ -110,6 +100,16 @@
                     "name": "Journal",
                     "type": "Button",
                     "id": "1bec4473-972b-45d0-8c83-c476f1395383",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Map",
+                    "type": "Button",
+                    "id": "32da72ce-f71c-40d8-8c15-8d308770a698",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -203,28 +203,6 @@
                     "processors": "",
                     "groups": "",
                     "action": "Boost",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "a2920117-c496-4bec-a7f7-eea61fa42425",
-                    "path": "<Keyboard>/alt",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "cd1a3871-8494-4fc5-b4c5-e55ef2a74f18",
-                    "path": "<Gamepad>/rightShoulder",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Dash",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -522,6 +500,28 @@
                     "processors": "",
                     "groups": "",
                     "action": "Journal",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2bf35799-9ac4-4366-813e-6e11a1532a27",
+                    "path": "<Keyboard>/m",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Map",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "02caae47-ec01-4a34-a1a2-f11372c0a75e",
+                    "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Map",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

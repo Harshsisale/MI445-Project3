@@ -28,10 +28,12 @@ public class InputManager : MonoBehaviour
     private InputAction boostAction;
     private InputAction propelAction;
     private InputAction journalAction;
+    private InputAction mapAction;
     
     public static bool boostHeld;
     public static bool propelHeld;
     public static bool journalPressed;
+    public static bool mapPressed;
 
     // General
     private InputAction interactAction;
@@ -64,6 +66,7 @@ public class InputManager : MonoBehaviour
 
         pauseAction = playerInput.actions["Pause"];
         journalAction = playerInput.actions["Journal"];
+        mapAction = playerInput.actions["Map"];
         navigateUIAction = playerInput.actions["NavigateUI"];
     }
 
@@ -81,6 +84,7 @@ public class InputManager : MonoBehaviour
 
         if (!RebindKey.IsRebinding) pausePressed = pauseAction.WasPressedThisFrame();
         journalPressed = journalAction.WasPressedThisFrame();
+        mapPressed = mapAction.WasPressedThisFrame();
 
         navigateUI = navigateUIAction.ReadValue<Vector2>();
         GetUINavigation();

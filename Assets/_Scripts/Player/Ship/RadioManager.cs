@@ -54,7 +54,7 @@ public class RadioManager : MonoBehaviour
 
     void Update()
     {
-        if (sources == null || PauseManager.IsPaused) return;
+        if (sources == null || PauseManager.IsPaused || JournalManager.JournalActive) return;
 
         if (InputManager.navigateRightPressed) NextStation();
         else if (InputManager.navigateLeftPressed) PreviousStation();

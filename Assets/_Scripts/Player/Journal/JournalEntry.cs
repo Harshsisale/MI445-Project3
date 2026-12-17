@@ -7,6 +7,7 @@ public class JournalEntry : ScriptableObject
     public string entryTitle;
     public string entryData;
     public Sprite entryImage;
+    public bool unlockOnAwake;
     public bool isUnlocked;
 
 

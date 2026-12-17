@@ -1211,7 +1211,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5072260226072689484, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6398924083980391219, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: journal
@@ -21899,7 +21899,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4172430263751908088, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_Pivot.x
@@ -105571,12 +105571,12 @@ SceneRoots:
   m_Roots:
   - {fileID: 128451860}
   - {fileID: 563570933}
-  - {fileID: 220925386}
   - {fileID: 1358349742}
   - {fileID: 304846857}
   - {fileID: 25203196}
   - {fileID: 1949266815}
   - {fileID: 1876067988}
   - {fileID: 1582159780}
+  - {fileID: 220925386}
   - {fileID: 1844382500}
   - {fileID: 2041946824}

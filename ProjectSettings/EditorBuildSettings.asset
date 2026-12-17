@@ -10,22 +10,10 @@ EditorBuildSettings:
     guid: 67f3b74237ddbac4ea65f2b456eb4c18
   - enabled: 1
     path: Assets/__Scenes/Demo Scenes/Space.unity
-    guid: 4b4fee1315973204a93785519a774c7c
-  - enabled: 1
-    path: Assets/__Scenes/Demo Scenes/Planet.unity
-    guid: f783a876f7d28a34dbeb549979f047d6
-  - enabled: 1
-    path: Assets/__Scenes/HarshTesting/text-testing.unity
-    guid: a82527e4112eb51479f4a4f55678be9c
-  - enabled: 1
-    path: Assets/__Scenes/HarshTesting/additve_test.unity
-    guid: 65f2745d99719714d8d79b5cf842202f
+    guid: 15539ff78a8bc7742a848988f73e2908
   - enabled: 1
     path: Assets/__Scenes/Tutorial_b1.unity
     guid: 587019e7a9c3dda4fb07c2a8ab15f368
-  - enabled: 1
-    path: Assets/__Scenes/Tutorial_a2.unity
-    guid: 1e6679f063f7e6e4181f13067187f5e8
   - enabled: 1
     path: Assets/__Scenes/MantisMansionLevelwCorners.unity
     guid: 9f5e0d1918199b24a9bd063e6ea56184

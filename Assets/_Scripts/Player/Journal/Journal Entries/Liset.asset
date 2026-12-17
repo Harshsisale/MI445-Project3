@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 063ec802f59239246bc8a1d3f5598841, type: 3}
-  m_Name: Entry 4
+  m_Name: Liset
   m_EditorClassIdentifier: Assembly-CSharp::JournalEntry
-  entryTitle: Diego
-  entryData: A tsundere
-  entryImage: {fileID: 5895880024489314735, guid: 32cd1b5fce722e244aedc626685316b4, type: 3}
+  entryTitle: Liset
+  entryData: My wonderful ship. She runs on the Manifold's Light. \n\nI can use the Propel binding to move her onwards, and the Boost binding to overcharge her with the Light, and greatly increase its speed.
+  entryImage: {fileID: 3062936361640292070, guid: dd37707a90d86654d9e900873b994cf7, type: 3}
+  unlockOnAwake: 1
   isUnlocked: 1

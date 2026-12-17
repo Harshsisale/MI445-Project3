@@ -7818,6 +7818,10 @@ PrefabInstance:
       propertyPath: speed
       value: 0.65
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -20.48
@@ -7862,10 +7866,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mansion Mantis 2
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8350,13 +8350,61 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1082099509547297302, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1082099509547297302, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1082099509547297302, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1082099509547297302, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -150
+      objectReference: {fileID: 0}
     - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_Name
       value: UI Canvas
       objectReference: {fileID: 0}
     - target: {fileID: 1514048285977896523, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576912919195122807, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576912919195122807, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576912919195122807, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1576912919195122807, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1637586660719205276, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1637586660719205276, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1637586660719205276, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1637586660719205276, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -250
       objectReference: {fileID: 0}
     - target: {fileID: 4172430263751908088, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_Pivot.x
@@ -8437,6 +8485,38 @@ PrefabInstance:
     - target: {fileID: 4172430263751908088, guid: f3d1294f225971c489993c862a722eb8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4684007396151043985, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4684007396151043985, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4684007396151043985, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4684007396151043985, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -450
+      objectReference: {fileID: 0}
+    - target: {fileID: 7498006125387969167, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7498006125387969167, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7498006125387969167, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7498006125387969167, guid: f3d1294f225971c489993c862a722eb8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -350
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16283,6 +16363,10 @@ PrefabInstance:
       propertyPath: target
       value: 
       objectReference: {fileID: 7844836238055475748}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.6198082
@@ -16327,10 +16411,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Weeping MantisA
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16352,6 +16432,10 @@ PrefabInstance:
       propertyPath: speed
       value: 0.65
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.39
@@ -16396,10 +16480,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mansion Mantis 3
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16994,6 +17074,10 @@ PrefabInstance:
       propertyPath: m_Offset.y
       value: -0.6686182
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.588329
@@ -17038,10 +17122,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chess Weeping Mantis
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17953,11 +18033,6 @@ Transform:
   - {fileID: 383096988}
   m_Father: {fileID: 1501909515}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -12.1}
---- !u!224 &790989419 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 4172430263751908088, guid: f3d1294f225971c489993c862a722eb8, type: 3}
-  m_PrefabInstance: {fileID: 326276189}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &846260648 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
@@ -28285,6 +28360,10 @@ PrefabInstance:
       propertyPath: speed
       value: 0.8
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.91
@@ -28329,10 +28408,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shuttle Weeping Mantis
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -28952,6 +29027,10 @@ PrefabInstance:
       propertyPath: target
       value: 
       objectReference: {fileID: 7844836238055475748}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 17.04362
@@ -28996,10 +29075,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Weeping MantisB
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -29123,6 +29198,10 @@ PrefabInstance:
       propertyPath: speed
       value: 1.25
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.88
@@ -29167,10 +29246,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MasWeeping Mantis B
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -29901,6 +29976,10 @@ PrefabInstance:
       propertyPath: speed
       value: 0.65
       objectReference: {fileID: 0}
+    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
+      propertyPath: fadeout
+      value: 
+      objectReference: {fileID: 1717411366}
     - target: {fileID: 6859025109725563231, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.2
@@ -29945,10 +30024,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mansion Mantis 1
       objectReference: {fileID: 0}
-    - target: {fileID: 2693397125857774632, guid: 66bddea61a6bf1b41944a8449765edc9, type: 3}
-      propertyPath: fadeout
-      value: 
-      objectReference: {fileID: 1717411366}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30198,11 +30273,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!4 &1947604315 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 14698976898819845, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
-  m_PrefabInstance: {fileID: 7578372786572230353}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1950422041
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63898,6 +63968,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3313327192578065107, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
+      propertyPath: fadeOverlay
+      value: 
+      objectReference: {fileID: 669019823}
     - target: {fileID: 3517237661942836129, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: pauseMenu
       value: 
@@ -63928,7 +64002,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5072260226072689484, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6398924083980391219, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
       propertyPath: journal
@@ -63950,10 +64024,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 3313327192578065107, guid: 15e72213383c7ef42bc2943b37335de5, type: 3}
-      propertyPath: fadeOverlay
-      value: 
-      objectReference: {fileID: 669019823}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

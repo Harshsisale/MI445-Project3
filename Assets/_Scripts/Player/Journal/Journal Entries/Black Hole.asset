@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 063ec802f59239246bc8a1d3f5598841, type: 3}
-  m_Name: Entry 1
+  m_Name: Black Hole
   m_EditorClassIdentifier: Assembly-CSharp::JournalEntry
-  entryTitle: Pikachu
-  entryData: An electric type pokemon
-  entryImage: {fileID: 7551071871341178678, guid: 7b1d143f960acb04b81ac655cc1a9015, type: 3}
+  entryTitle: Black Hole
+  entryData: An entity created when a star collapses unto itself. Unfathomably massive, with such intense gravity that light itself becomes trapped within.
+  entryImage: {fileID: 21300000, guid: 07134027137157f40947c1928d34689e, type: 3}
+  unlockOnAwake: 0
   isUnlocked: 1

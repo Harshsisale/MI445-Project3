@@ -10,9 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 063ec802f59239246bc8a1d3f5598841, type: 3}
-  m_Name: Entry 3
+  m_Name: Manifold
   m_EditorClassIdentifier: Assembly-CSharp::JournalEntry
-  entryTitle: Bulbasaur
-  entryData: A grass type pokemon.
-  entryImage: {fileID: -4938946576939203426, guid: 393ac19538ca90d4e8dd2a289313fdad, type: 3}
-  isUnlocked: 0
+  entryTitle: The Manifold
+  entryData: The legends say my planet used to be a moon, eons ago. \n\nIt was decoupled, unmoored, but its Light still shines eternal in the darkness of space.
+  entryImage: {fileID: 21300000, guid: b42a13ed26ddb11448f42bc64904c072, type: 3}
+  unlockOnAwake: 1
+  isUnlocked: 1

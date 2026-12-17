@@ -17,7 +17,8 @@ public class JournalManager : MonoBehaviour
     [SerializeField] private string lockedEntryText;
 
     private int maxEntryCount;
-    private bool journalActive;
+
+    public static bool JournalActive { get; private set; }
 
     void Awake()
     {
@@ -27,7 +28,7 @@ public class JournalManager : MonoBehaviour
 
         for (int entryIdx = 0; entryIdx < maxEntryCount; entryIdx++)
         {
-            entries[entryIdx].isUnlocked = false;
+            entries[entryIdx].isUnlocked = entries[entryIdx].unlockOnAwake;
         }
     }
 
@@ -43,7 +44,7 @@ public class JournalManager : MonoBehaviour
 
     void NavigateJournal()
     {
-        if (!journalActive) return;
+        if (!JournalActive) return;
 
         if (InputManager.navigateRightPressed)          // right input
         {
@@ -77,9 +78,9 @@ public class JournalManager : MonoBehaviour
 
     void ToggleJournal()
     {
-        journalActive = !journalActive;
+        JournalActive = !JournalActive;
 
-        if (journalActive)
+        if (JournalActive)
         {
             if (journal != null) journal.SetActive(true);
         }
