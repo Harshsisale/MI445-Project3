@@ -10,6 +10,7 @@ public class SpaceInteractable : MonoBehaviour
 
     [TextArea]
     public string message = "You can't land here."; //Message if no level transition
+    public string relandMessage = "I've already lit up this planet...";
     public LevelTransition levelTransition;
     public PlanetLoader planetLoader;
     [SerializeField] private string planetSceneName;
@@ -88,7 +89,7 @@ public class SpaceInteractable : MonoBehaviour
         if (planetLoader != null)
         {
             if (planetLoader.IsPlanetCleared(planetSceneName))
-                typewriter.showMessage("I've already lit up this planet...");
+                typewriter.showMessage(relandMessage);
             else
                 planetLoader.LoadPlanet(planetSceneName);
         }

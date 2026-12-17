@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2402918167252151227}
   - component: {fileID: 1254909257280381888}
   - component: {fileID: 906356614018117123}
+  - component: {fileID: 1825960397309168915}
   m_Layer: 0
   m_Name: ExitShip
   m_TagString: Untagged
@@ -109,6 +110,36 @@ MonoBehaviour:
   lightPost: {fileID: 0}
   glowObject: {fileID: 9205335647394312128}
   activeOnWake: 0
+--- !u!114 &1825960397309168915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117911018059222498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fa78221d8d874a449c87c96e5f3f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CheatCode
+  sequence: 00000000010000000200000003000000040000000400000005000000i
+  timeout: 2
+  ignoreWhilePaused: 1
+  onCompleted:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 9205335647394312128}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1 &9205335647394312128
 GameObject:
   m_ObjectHideFlags: 0
