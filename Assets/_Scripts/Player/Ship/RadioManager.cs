@@ -111,5 +111,10 @@ public class RadioManager : MonoBehaviour
         if (sources == null) return;
         SetStation((CurrentIdx - 1 + stations.Length) % stations.Length);
     }
+
+    public void ChangeVolume(float volume)
+    {
+        listenVolume = volume;
+    }
     
 }
