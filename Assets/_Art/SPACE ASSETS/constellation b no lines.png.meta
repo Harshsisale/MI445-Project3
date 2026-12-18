@@ -1,0 +1,5150 @@
+fileFormatVersion: 2
+guid: d90437ad34b59564c92aef3a10368253
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7783301022130180070
+    second: constellation b no lines_0
+  - first:
+      213: 3113092960627727220
+    second: constellation b no lines_1
+  - first:
+      213: 3725550747010966880
+    second: constellation b no lines_2
+  - first:
+      213: 3469250946758826229
+    second: constellation b no lines_3
+  - first:
+      213: -4651657750015277917
+    second: constellation b no lines_4
+  - first:
+      213: -4514031243435371236
+    second: constellation b no lines_5
+  - first:
+      213: 3526911417318101910
+    second: constellation b no lines_6
+  - first:
+      213: 6925533192599701368
+    second: constellation b no lines_7
+  - first:
+      213: 1125533898581696398
+    second: constellation b no lines_8
+  - first:
+      213: 7901640014218587026
+    second: constellation b no lines_9
+  - first:
+      213: 4485461106121402962
+    second: constellation b no lines_10
+  - first:
+      213: 7183971074104639431
+    second: constellation b no lines_11
+  - first:
+      213: -5033495524354443424
+    second: constellation b no lines_12
+  - first:
+      213: -7422014841072181218
+    second: constellation b no lines_13
+  - first:
+      213: 6742255359609083646
+    second: constellation b no lines_14
+  - first:
+      213: 2824840148344813149
+    second: constellation b no lines_15
+  - first:
+      213: -4329942255222463126
+    second: constellation b no lines_16
+  - first:
+      213: -9121413438950979016
+    second: constellation b no lines_17
+  - first:
+      213: 5360948181000174809
+    second: constellation b no lines_18
+  - first:
+      213: -805730509624218052
+    second: constellation b no lines_19
+  - first:
+      213: 973625744345803291
+    second: constellation b no lines_20
+  - first:
+      213: 7293545168041967934
+    second: constellation b no lines_21
+  - first:
+      213: -4658901704331781873
+    second: constellation b no lines_22
+  - first:
+      213: 8099760459634835236
+    second: constellation b no lines_23
+  - first:
+      213: -6598362798250347885
+    second: constellation b no lines_24
+  - first:
+      213: 6168084944419344870
+    second: constellation b no lines_25
+  - first:
+      213: 8808329025924375920
+    second: constellation b no lines_26
+  - first:
+      213: 5422577201496529078
+    second: constellation b no lines_27
+  - first:
+      213: -5676596215441025144
+    second: constellation b no lines_28
+  - first:
+      213: 6474027890383407338
+    second: constellation b no lines_29
+  - first:
+      213: -5708798979989190800
+    second: constellation b no lines_30
+  - first:
+      213: 1881139016444371812
+    second: constellation b no lines_31
+  - first:
+      213: -261982001039655638
+    second: constellation b no lines_32
+  - first:
+      213: -1490545576997407183
+    second: constellation b no lines_33
+  - first:
+      213: 6071715952122274149
+    second: constellation b no lines_34
+  - first:
+      213: -6756156211310771818
+    second: constellation b no lines_35
+  - first:
+      213: 5405339531917901115
+    second: constellation b no lines_36
+  - first:
+      213: 5903856255286723687
+    second: constellation b no lines_37
+  - first:
+      213: -350315349096659279
+    second: constellation b no lines_38
+  - first:
+      213: 7282084622816385112
+    second: constellation b no lines_39
+  - first:
+      213: -1725555622140149331
+    second: constellation b no lines_40
+  - first:
+      213: 2706721760708208985
+    second: constellation b no lines_41
+  - first:
+      213: 5805818864624526169
+    second: constellation b no lines_42
+  - first:
+      213: 3540233540480391996
+    second: constellation b no lines_43
+  - first:
+      213: -3357584087998094733
+    second: constellation b no lines_44
+  - first:
+      213: 939250415476202955
+    second: constellation b no lines_45
+  - first:
+      213: 8777788439089048452
+    second: constellation b no lines_46
+  - first:
+      213: 6454537127273273052
+    second: constellation b no lines_47
+  - first:
+      213: 3147307516695877793
+    second: constellation b no lines_48
+  - first:
+      213: 7696953752409166631
+    second: constellation b no lines_49
+  - first:
+      213: 5402551723031400206
+    second: constellation b no lines_50
+  - first:
+      213: -7236613721906452935
+    second: constellation b no lines_51
+  - first:
+      213: 2776241183873785646
+    second: constellation b no lines_52
+  - first:
+      213: 3807994629448044232
+    second: constellation b no lines_53
+  - first:
+      213: 3968118851817435969
+    second: constellation b no lines_54
+  - first:
+      213: 4003638777945444548
+    second: constellation b no lines_55
+  - first:
+      213: -533293924940047217
+    second: constellation b no lines_56
+  - first:
+      213: 4845158944362162027
+    second: constellation b no lines_57
+  - first:
+      213: 544240731478432429
+    second: constellation b no lines_58
+  - first:
+      213: 7388951182375730371
+    second: constellation b no lines_59
+  - first:
+      213: -3770348730214033673
+    second: constellation b no lines_60
+  - first:
+      213: -6172068877456110864
+    second: constellation b no lines_61
+  - first:
+      213: -1979071487172809526
+    second: constellation b no lines_62
+  - first:
+      213: -7821683288452795744
+    second: constellation b no lines_63
+  - first:
+      213: 1076516272538145078
+    second: constellation b no lines_64
+  - first:
+      213: 8006229341930127183
+    second: constellation b no lines_65
+  - first:
+      213: 3844372432728909388
+    second: constellation b no lines_66
+  - first:
+      213: 8786803749409951968
+    second: constellation b no lines_67
+  - first:
+      213: 212221003689073191
+    second: constellation b no lines_68
+  - first:
+      213: -3310055239281864166
+    second: constellation b no lines_69
+  - first:
+      213: 6667681412889260228
+    second: constellation b no lines_70
+  - first:
+      213: 147401520867763803
+    second: constellation b no lines_71
+  - first:
+      213: -3853311970376179649
+    second: constellation b no lines_72
+  - first:
+      213: -2732380593959350222
+    second: constellation b no lines_73
+  - first:
+      213: 8687071307327664359
+    second: constellation b no lines_74
+  - first:
+      213: -5520361415425674926
+    second: constellation b no lines_75
+  - first:
+      213: 3958401454560608978
+    second: constellation b no lines_76
+  - first:
+      213: 8227218332723268915
+    second: constellation b no lines_77
+  - first:
+      213: 3879218711532641528
+    second: constellation b no lines_78
+  - first:
+      213: 2754103299464612443
+    second: constellation b no lines_79
+  - first:
+      213: 4182068767693734224
+    second: constellation b no lines_80
+  - first:
+      213: -1497248498376737494
+    second: constellation b no lines_81
+  - first:
+      213: 3667198164129212883
+    second: constellation b no lines_82
+  - first:
+      213: 1789086942096801543
+    second: constellation b no lines_83
+  - first:
+      213: -7284643386101396618
+    second: constellation b no lines_84
+  - first:
+      213: -8978112408600379547
+    second: constellation b no lines_85
+  - first:
+      213: -8630166184760821468
+    second: constellation b no lines_86
+  - first:
+      213: -3530985042504307644
+    second: constellation b no lines_87
+  - first:
+      213: 5215327973657146395
+    second: constellation b no lines_88
+  - first:
+      213: -357039920079071750
+    second: constellation b no lines_89
+  - first:
+      213: -3519084577031873586
+    second: constellation b no lines_90
+  - first:
+      213: 2180085454795305965
+    second: constellation b no lines_91
+  - first:
+      213: -2623455595678357330
+    second: constellation b no lines_92
+  - first:
+      213: 2392134257782416022
+    second: constellation b no lines_93
+  - first:
+      213: -5118939411873785837
+    second: constellation b no lines_94
+  - first:
+      213: -1398748716008203086
+    second: constellation b no lines_95
+  - first:
+      213: 3359838831137184665
+    second: constellation b no lines_96
+  - first:
+      213: 362775440680007314
+    second: constellation b no lines_97
+  - first:
+      213: 4711724391734481154
+    second: constellation b no lines_98
+  - first:
+      213: 1040392212347268849
+    second: constellation b no lines_99
+  - first:
+      213: -5481665167834853126
+    second: constellation b no lines_100
+  - first:
+      213: 4808625306079573280
+    second: constellation b no lines_101
+  - first:
+      213: 3071384823417685249
+    second: constellation b no lines_102
+  - first:
+      213: -6314897603103151733
+    second: constellation b no lines_103
+  - first:
+      213: -5244213298296346991
+    second: constellation b no lines_104
+  - first:
+      213: -1275778078911611719
+    second: constellation b no lines_105
+  - first:
+      213: 7676022186415909840
+    second: constellation b no lines_106
+  - first:
+      213: 6992143404216173816
+    second: constellation b no lines_107
+  - first:
+      213: 5473557530270997294
+    second: constellation b no lines_108
+  - first:
+      213: 3883273958007727478
+    second: constellation b no lines_109
+  - first:
+      213: -7587128498943033600
+    second: constellation b no lines_110
+  - first:
+      213: 7805274748715489675
+    second: constellation b no lines_111
+  - first:
+      213: 2004655867280010743
+    second: constellation b no lines_112
+  - first:
+      213: -7515666262664346826
+    second: constellation b no lines_113
+  - first:
+      213: -3206386638326722405
+    second: constellation b no lines_114
+  - first:
+      213: -2332463373757590704
+    second: constellation b no lines_115
+  - first:
+      213: 8177621262159304769
+    second: constellation b no lines_116
+  - first:
+      213: -6951378000544439104
+    second: constellation b no lines_117
+  - first:
+      213: 4675512450472365063
+    second: constellation b no lines_118
+  - first:
+      213: 688602237811120892
+    second: constellation b no lines_119
+  - first:
+      213: 434334186037717671
+    second: constellation b no lines_120
+  - first:
+      213: 7372676333705096719
+    second: constellation b no lines_121
+  - first:
+      213: 4700915014410229183
+    second: constellation b no lines_122
+  - first:
+      213: 8306041828577877790
+    second: constellation b no lines_123
+  - first:
+      213: -6005934024797039981
+    second: constellation b no lines_124
+  - first:
+      213: 1748407702027166012
+    second: constellation b no lines_125
+  - first:
+      213: 2252724051119229002
+    second: constellation b no lines_126
+  - first:
+      213: -6374892735560876897
+    second: constellation b no lines_127
+  - first:
+      213: -5057588206436626345
+    second: constellation b no lines_128
+  - first:
+      213: -3274295461717495718
+    second: constellation b no lines_129
+  - first:
+      213: -3938776463282652139
+    second: constellation b no lines_130
+  - first:
+      213: 9127347475183556558
+    second: constellation b no lines_131
+  - first:
+      213: -5536958091512989337
+    second: constellation b no lines_132
+  - first:
+      213: 117847249387304173
+    second: constellation b no lines_133
+  - first:
+      213: 5938829290767471740
+    second: constellation b no lines_134
+  - first:
+      213: 7394630480294329750
+    second: constellation b no lines_135
+  - first:
+      213: -4295999657012788892
+    second: constellation b no lines_136
+  - first:
+      213: 1122603536238459211
+    second: constellation b no lines_137
+  - first:
+      213: 2355848493773199686
+    second: constellation b no lines_138
+  - first:
+      213: -9100157558370478207
+    second: constellation b no lines_139
+  - first:
+      213: 5776448865686184853
+    second: constellation b no lines_140
+  - first:
+      213: -6857583873700711384
+    second: constellation b no lines_141
+  - first:
+      213: -663156222042189587
+    second: constellation b no lines_142
+  - first:
+      213: 8623267424756600246
+    second: constellation b no lines_143
+  - first:
+      213: 3874346007066045127
+    second: constellation b no lines_144
+  - first:
+      213: 2468888531553276122
+    second: constellation b no lines_145
+  - first:
+      213: 4320739262447338955
+    second: constellation b no lines_146
+  - first:
+      213: -588232595535725911
+    second: constellation b no lines_147
+  - first:
+      213: -2398180633378703419
+    second: constellation b no lines_148
+  - first:
+      213: 3678158919253409403
+    second: constellation b no lines_149
+  - first:
+      213: 3745988565699190359
+    second: constellation b no lines_150
+  - first:
+      213: -103251463279603176
+    second: constellation b no lines_151
+  - first:
+      213: -2603935009251290332
+    second: constellation b no lines_152
+  - first:
+      213: 1910921337945425557
+    second: constellation b no lines_153
+  - first:
+      213: 7561191721456632469
+    second: constellation b no lines_154
+  - first:
+      213: 3830223237300293274
+    second: constellation b no lines_155
+  - first:
+      213: 7981247464926139183
+    second: constellation b no lines_156
+  - first:
+      213: -860282923407239082
+    second: constellation b no lines_157
+  - first:
+      213: -9173941187164258666
+    second: constellation b no lines_158
+  - first:
+      213: -7520712587199735685
+    second: constellation b no lines_159
+  - first:
+      213: -6549942714885232476
+    second: constellation b no lines_160
+  - first:
+      213: -7691512006713695973
+    second: constellation b no lines_161
+  - first:
+      213: 8097333643648108738
+    second: constellation b no lines_162
+  - first:
+      213: 3917385103916852190
+    second: constellation b no lines_163
+  - first:
+      213: 6740628522424786817
+    second: constellation b no lines_164
+  - first:
+      213: 8860306896333292648
+    second: constellation b no lines_165
+  - first:
+      213: -2568371654129361829
+    second: constellation b no lines_166
+  - first:
+      213: 3928471975882034894
+    second: constellation b no lines_167
+  - first:
+      213: 174666879876890264
+    second: constellation b no lines_168
+  - first:
+      213: -386515611906427385
+    second: constellation b no lines_169
+  - first:
+      213: -4782783186234740241
+    second: constellation b no lines_170
+  - first:
+      213: 6844026996453341711
+    second: constellation b no lines_171
+  - first:
+      213: 1946255926703834374
+    second: constellation b no lines_172
+  - first:
+      213: -1954373275451519735
+    second: constellation b no lines_173
+  - first:
+      213: 5247164778122599266
+    second: constellation b no lines_174
+  - first:
+      213: 8813907422297617199
+    second: constellation b no lines_175
+  - first:
+      213: -1655354460692298382
+    second: constellation b no lines_176
+  - first:
+      213: 1288220905798480277
+    second: constellation b no lines_177
+  - first:
+      213: 303831478280433451
+    second: constellation b no lines_178
+  - first:
+      213: -2763977663446281629
+    second: constellation b no lines_179
+  - first:
+      213: -2659780087481634246
+    second: constellation b no lines_180
+  - first:
+      213: 1962156026320571342
+    second: constellation b no lines_181
+  - first:
+      213: -5963908940171932748
+    second: constellation b no lines_182
+  - first:
+      213: 5433792069974454123
+    second: constellation b no lines_183
+  - first:
+      213: -4922973359301032564
+    second: constellation b no lines_184
+  - first:
+      213: 5182206448683300421
+    second: constellation b no lines_185
+  - first:
+      213: -1506190842123818434
+    second: constellation b no lines_186
+  - first:
+      213: -5830718733311306121
+    second: constellation b no lines_187
+  - first:
+      213: -2477522976997969465
+    second: constellation b no lines_188
+  - first:
+      213: -6499960638018820388
+    second: constellation b no lines_189
+  - first:
+      213: 4630474217827458312
+    second: constellation b no lines_190
+  - first:
+      213: 2719207961749199228
+    second: constellation b no lines_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: constellation b no lines_0
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1914
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10fef345f82cf390800000000000000
+      internalID: -7783301022130180070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_1
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1930
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b1cf6cd8de33b20800000000000000
+      internalID: 3113092960627727220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_2
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1926
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065a7446aa0d3b330800000000000000
+      internalID: 3725550747010966880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_3
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1879
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f85f3eea51452030800000000000000
+      internalID: 3469250946758826229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_4
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1892
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a485a10cedf17fb0800000000000000
+      internalID: -4651657750015277917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_5
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1860
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15150e1080fa51c0800000000000000
+      internalID: -4514031243435371236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_6
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1846
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693d3876f3b12f030800000000000000
+      internalID: 3526911417318101910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_7
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1819
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8770511eebf6c1060800000000000000
+      internalID: 6925533192599701368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1831
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f5f9f0e13be9f00800000000000000
+      internalID: 1125533898581696398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_9
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1772
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29be28e6ab348ad60800000000000000
+      internalID: 7901640014218587026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_10
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1786
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a623c6c1f8f3e30800000000000000
+      internalID: 4485461106121402962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_11
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1785
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf30bc21a792b360800000000000000
+      internalID: 7183971074104639431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_12
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1746
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067b55c3d7e652ab0800000000000000
+      internalID: -5033495524354443424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_13
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1750
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10273853d4bff890800000000000000
+      internalID: -7422014841072181218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_14
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1685
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6197e078d419d50800000000000000
+      internalID: 6742255359609083646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_15
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1658
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ba55f529d33720800000000000000
+      internalID: 2824840148344813149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_16
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1637
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65e28bb574f8e3c0800000000000000
+      internalID: -4329942255222463126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_17
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1643
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a4ad9fdca3a6180800000000000000
+      internalID: -9121413438950979016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_18
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1650
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcbac397f9e56a40800000000000000
+      internalID: 5360948181000174809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_19
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1661
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e6725de5871d4f0800000000000000
+      internalID: -805730509624218052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_20
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1650
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a28ebb473038d00800000000000000
+      internalID: 973625744345803291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_21
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1630
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31886effa0e73560800000000000000
+      internalID: 7293545168041967934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_22
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1632
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0997d57591485fb0800000000000000
+      internalID: -4658901704331781873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_23
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1589
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ff9424931286070800000000000000
+      internalID: 8099760459634835236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_24
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1586
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392b22f9ef7ed64a0800000000000000
+      internalID: -6598362798250347885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_25
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1584
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1dc88b390799550800000000000000
+      internalID: 6168084944419344870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_26
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1602
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0752cfe94987d3a70800000000000000
+      internalID: 8808329025924375920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_27
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1599
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b815561c3dd04b40800000000000000
+      internalID: 5422577201496529078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_28
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1594
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8879f4561dda831b0800000000000000
+      internalID: -5676596215441025144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_29
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1576
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae84640c01e58d950800000000000000
+      internalID: 6474027890383407338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_30
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1579
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077c1aff29546c0b0800000000000000
+      internalID: -5708798979989190800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_31
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1575
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4636b4008f52b1a10800000000000000
+      internalID: 1881139016444371812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_32
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1572
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d3c7212c04d5cf0800000000000000
+      internalID: -261982001039655638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_33
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1552
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1363a89e1b4805be0800000000000000
+      internalID: -1490545576997407183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_34
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 1561
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56122573d71134450800000000000000
+      internalID: 6071715952122274149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_35
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 1546
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691c5c1b8bf4d32a0800000000000000
+      internalID: -6756156211310771818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_36
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1517
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3db7526aaf930b40800000000000000
+      internalID: 5405339531917901115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_37
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1537
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7644555fbf5bee150800000000000000
+      internalID: 5903856255286723687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_38
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1467
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b60ab9cb0e632bf0800000000000000
+      internalID: -350315349096659279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_39
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 1464
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8581e4fd1692f0560800000000000000
+      internalID: 7282084622816385112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_40
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1417
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da18826dd489d08e0800000000000000
+      internalID: -1725555622140149331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_41
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1375
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95925dcb915309520800000000000000
+      internalID: 2706721760708208985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_42
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1394
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953e4303f79629050800000000000000
+      internalID: 5805818864624526169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_43
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1390
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bd14ae5af612130800000000000000
+      internalID: 3540233540480391996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_44
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1319
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372ae5baf077761d0800000000000000
+      internalID: -3357584087998094733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_45
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1332
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdd899c643e80d00800000000000000
+      internalID: 939250415476202955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_46
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1341
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bee612418f0d970800000000000000
+      internalID: 8777788439089048452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_47
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1315
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd691b4d15f139950800000000000000
+      internalID: 6454537127273273052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_48
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1235
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a81393e28b7dab20800000000000000
+      internalID: 3147307516695877793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_49
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1245
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72355f858a211da60800000000000000
+      internalID: 7696953752409166631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_50
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1238
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f06fb0b28b9fa40800000000000000
+      internalID: 5402551723031400206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_51
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1221
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9366c014922629b90800000000000000
+      internalID: -7236613721906452935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_52
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1195
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f5b97c5a0378620800000000000000
+      internalID: 2776241183873785646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_53
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1170
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce88da90f6b8d430800000000000000
+      internalID: 3807994629448044232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_54
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 1196
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143fb1d5217911730800000000000000
+      internalID: 3968118851817435969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_55
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1156
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0da60a148cf8730800000000000000
+      internalID: 4003638777945444548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_56
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1151
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c1313300c5998f0800000000000000
+      internalID: -533293924940047217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_57
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1157
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67630f93667d3340800000000000000
+      internalID: 4845158944362162027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_58
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1113
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa1210df088d8700800000000000000
+      internalID: 544240731478432429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_59
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1131
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3538b3f3da8660800000000000000
+      internalID: 7388951182375730371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_60
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1128
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f65f385ec70dabc0800000000000000
+      internalID: -3770348730214033673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_61
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1131
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa0cf59e08685aa0800000000000000
+      internalID: -6172068877456110864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_62
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1125
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acce5fdc7fce884e0800000000000000
+      internalID: -1979071487172809526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_63
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1110
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2792e7d7cc37390800000000000000
+      internalID: -7821683288452795744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_64
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1108
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6315093a8dd80fe00800000000000000
+      internalID: 1076516272538145078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_65
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1108
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ffd0cea27db1f60800000000000000
+      internalID: 8006229341930127183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_66
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1078
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c466c15fb54f95530800000000000000
+      internalID: 3844372432728909388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_67
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1077
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e096a2a47ff0f970800000000000000
+      internalID: 8786803749409951968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_68
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1092
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a93c2e0e5f1f200800000000000000
+      internalID: 212221003689073191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_69
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1078
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a121fab1c425012d0800000000000000
+      internalID: -3310055239281864166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_70
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1051
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c03dba0bec588c50800000000000000
+      internalID: 6667681412889260228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_71
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1069
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56ecaaf6ecab0200800000000000000
+      internalID: 147401520867763803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_72
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1066
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30a7fcbd29468ac0800000000000000
+      internalID: -3853311970376179649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_73
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 1057
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d1e99352a41ad0800000000000000
+      internalID: -2732380593959350222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_74
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1070
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f0c3f35dae8870800000000000000
+      internalID: 8687071307327664359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_75
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1046
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251b7c17a8cb363b0800000000000000
+      internalID: -5520361415425674926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_76
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1036
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2897186211fe630800000000000000
+      internalID: 3958401454560608978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_77
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1049
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d4d83eb73fc2270800000000000000
+      internalID: 8227218332723268915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_78
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1039
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc93fa7dd0c5d530800000000000000
+      internalID: 3879218711532641528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_79
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1046
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ac157eb5a883620800000000000000
+      internalID: 2754103299464612443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_80
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1053
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05104acf261b90a30800000000000000
+      internalID: 4182068767693734224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_81
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1011
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d74c96c64b83be0800000000000000
+      internalID: -1497248498376737494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_82
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1021
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9e2e5fc4184e230800000000000000
+      internalID: 3667198164129212883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_83
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1015
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f38f7481d14d810800000000000000
+      internalID: 1789086942096801543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_84
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1013
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b0700af6fb7ea90800000000000000
+      internalID: -7284643386101396618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_85
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 1009
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ff8db1556576380800000000000000
+      internalID: -8978112408600379547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_86
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1013
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4293ebc549d7b3880800000000000000
+      internalID: -8630166184760821468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_87
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 981
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c2052dfcb6ffec0800000000000000
+      internalID: -3530985042504307644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_88
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 982
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14fdf8f821906840800000000000000
+      internalID: 5215327973657146395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_89
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 997
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af59d09951a8b0bf0800000000000000
+      internalID: -357039920079071750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_90
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 991
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb957bd833b92fc0800000000000000
+      internalID: -3519084577031873586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_91
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 986
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3f119ab28314e10800000000000000
+      internalID: 2180085454795305965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_92
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 985
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8a49f090d979bd0800000000000000
+      internalID: -2623455595678357330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_93
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 984
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692e922fe61923120800000000000000
+      internalID: 2392134257782416022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_94
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 974
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3181488e9bfd5f8b0800000000000000
+      internalID: -5118939411873785837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_95
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 987
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc1c442475a69ce0800000000000000
+      internalID: -1398748716008203086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_96
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 956
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bde70ad9b80ae20800000000000000
+      internalID: 3359838831137184665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_97
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 953
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296b7fa5756d80500800000000000000
+      internalID: 362775440680007314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_98
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 968
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20190e8de58636140800000000000000
+      internalID: 4711724391734481154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_99
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 960
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1feaa047437307e00800000000000000
+      internalID: 1040392212347268849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_100
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 966
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0529da2963de3b0800000000000000
+      internalID: -5481665167834853126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_101
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 942
+        width: 22
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025b3da1d3babb240800000000000000
+      internalID: 4808625306079573280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_102
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 920
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10546585930cf9a20800000000000000
+      internalID: 3071384823417685249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_103
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 933
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b892216761afc58a0800000000000000
+      internalID: -6314897603103151733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_104
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 920
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196aaac4acfc837b0800000000000000
+      internalID: -5244213298296346991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_105
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 937
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc3e3ab8968b4ee0800000000000000
+      internalID: -1275778078911611719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_106
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 934
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db665d5285b68a60800000000000000
+      internalID: 7676022186415909840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_107
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 918
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f445e25165190160800000000000000
+      internalID: 6992143404216173816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_108
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 913
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b9779d29bf5fb40800000000000000
+      internalID: 5473557530270997294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_109
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 922
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6756390271924e530800000000000000
+      internalID: 3883273958007727478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_110
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 909
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ff14b14da15b690800000000000000
+      internalID: -7587128498943033600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_111
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 894
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b895383a708e15c60800000000000000
+      internalID: 7805274748715489675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_112
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 903
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fda022e3e7f1db10800000000000000
+      internalID: 2004655867280010743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_113
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 884
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63301839a5df2b790800000000000000
+      internalID: -7515666262664346826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_114
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 877
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b901af13750a083d0800000000000000
+      internalID: -3206386638326722405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_115
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 872
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053d1936bec61afd0800000000000000
+      internalID: -2332463373757590704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_116
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 857
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148dfa6063fbc7170800000000000000
+      internalID: 8177621262159304769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_117
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 847
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4651ad98eb78f90800000000000000
+      internalID: -6951378000544439104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_118
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 808
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c42514dc1c2e040800000000000000
+      internalID: 4675512450472365063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_119
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 738
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa554046186e8900800000000000000
+      internalID: 688602237811120892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_120
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 770
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa269814a0170600800000000000000
+      internalID: 434334186037717671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_121
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 766
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eeb6a3012015660800000000000000
+      internalID: 7372676333705096719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_122
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 735
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5d8319c410d3140800000000000000
+      internalID: 4700915014410229183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_123
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 745
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f9be9290df44370800000000000000
+      internalID: 8306041828577877790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_124
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 724
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3925a8343d2a6aca0800000000000000
+      internalID: -6005934024797039981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_125
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 715
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31e2e1aa87934810800000000000000
+      internalID: 1748407702027166012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_126
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 703
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48c0fbc698434f10800000000000000
+      internalID: 2252724051119229002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_127
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 700
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cfca725d4d787a0800000000000000
+      internalID: -6374892735560876897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_128
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 715
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750d32f8256dfc9b0800000000000000
+      internalID: -5057588206436626345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_129
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 678
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50b7a220ad5f82d0800000000000000
+      internalID: -3274295461717495718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_130
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 686
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3e58dca7a659c0800000000000000
+      internalID: -3938776463282652139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_131
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 683
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7dfdf7b2adaae70800000000000000
+      internalID: 9127347475183556558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_132
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 697
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769b42ba3f5c823b0800000000000000
+      internalID: -5536958091512989337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_133
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 662
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4bc7de27da2a100800000000000000
+      internalID: 117847249387304173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_134
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 681
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7451e156c5fa6250800000000000000
+      internalID: 5938829290767471740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_135
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 671
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d383f4e310f9660800000000000000
+      internalID: 7394630480294329750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_136
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 647
+        width: 104
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4618d88b21b8164c0800000000000000
+      internalID: -4295999657012788892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_137
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 658
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b493719e7f9449f00800000000000000
+      internalID: 1122603536238459211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_138
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 646
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499df729b7a1b020800000000000000
+      internalID: 2355848493773199686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_139
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 666
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187dd355aeeb5b180800000000000000
+      internalID: -9100157558370478207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_140
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 644
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593ee6e63a11a2050800000000000000
+      internalID: 5776448865686184853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_141
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 620
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8243f96ccc7f4d0a0800000000000000
+      internalID: -6857583873700711384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_142
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 646
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0d59afdeefbc6f0800000000000000
+      internalID: -663156222042189587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_143
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 628
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd80d7e8000ca770800000000000000
+      internalID: 8623267424756600246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_144
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 641
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caef109a2174c530800000000000000
+      internalID: 3874346007066045127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_145
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 616
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0d449e901434220800000000000000
+      internalID: 2468888531553276122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_146
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 604
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5c149877956fb30800000000000000
+      internalID: 4320739262447338955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_147
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 618
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa79c9229d26d7f0800000000000000
+      internalID: -588232595535725911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_148
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 608
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7bd388b63f7bed0800000000000000
+      internalID: -2398180633378703419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_149
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 604
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb881ac027b0330800000000000000
+      internalID: 3678158919253409403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_150
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 600
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75edc2fd0cc6cf330800000000000000
+      internalID: 3745988565699190359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_151
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 606
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8121ea8575d219ef0800000000000000
+      internalID: -103251463279603176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_152
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 591
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4239f53c7e6fcdbd0800000000000000
+      internalID: -2603935009251290332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_153
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 578
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59683f515d4f48a10800000000000000
+      internalID: 1910921337945425557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_154
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 589
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5920c0c4fcfbee860800000000000000
+      internalID: 7561191721456632469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_155
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 583
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e0bbdadbfa72530800000000000000
+      internalID: 3830223237300293274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_156
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 592
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23d86b684613ce60800000000000000
+      internalID: 7981247464926139183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_157
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 582
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581af73d39af04f0800000000000000
+      internalID: -860282923407239082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_158
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 566
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ebfbc881d9fa080800000000000000
+      internalID: -9173941187164258666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_159
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 577
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7896269fbf01a790800000000000000
+      internalID: -7520712587199735685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_160
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 575
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8ab1ccdcde915a0800000000000000
+      internalID: -6549942714885232476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_161
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 575
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11ad2ec492424590800000000000000
+      internalID: -7691512006713695973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_162
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 550
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c807712c028f5070800000000000000
+      internalID: 8097333643648108738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_163
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 558
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3ee5f2ff85d5630800000000000000
+      internalID: 3917385103916852190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_164
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 544
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fdef18de58b8d50800000000000000
+      internalID: 6740628522424786817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_165
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 555
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864c3e4ad2226fa70800000000000000
+      internalID: 8860306896333292648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_166
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 530
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cdf60a69f4b5cd0800000000000000
+      internalID: -2568371654129361829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_167
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 537
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece8688b27cb48630800000000000000
+      internalID: 3928471975882034894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_168
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 526
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e76111a9a8c6200800000000000000
+      internalID: 174666879876890264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_169
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 512
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706bc2c4912d2aaf0800000000000000
+      internalID: -386515611906427385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_170
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 516
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe174ca480420adb0800000000000000
+      internalID: -4782783186234740241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_171
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 476
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0af8c4ca4edafe50800000000000000
+      internalID: 6844026996453341711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_172
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 499
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6054e21247d720b10800000000000000
+      internalID: 1946255926703834374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_173
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 476
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d02365cdba0e4e0800000000000000
+      internalID: -1954373275451519735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_174
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 433
+        width: 15
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b50f5a09ca1d840800000000000000
+      internalID: 5247164778122599266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_175
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 482
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f237a3d3a1a415a70800000000000000
+      internalID: 8813907422297617199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_176
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 479
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275c31173eff609e0800000000000000
+      internalID: -1655354460692298382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_177
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 473
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591b95aa61ea0e110800000000000000
+      internalID: 1288220905798480277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_178
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 469
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fac76ae1d673400800000000000000
+      internalID: 303831478280433451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_179
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 415
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3629b2395f064a9d0800000000000000
+      internalID: -2763977663446281629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_180
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 423
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32fff04a10961bd0800000000000000
+      internalID: -2659780087481634246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_181
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 407
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbcabe828afa3b10800000000000000
+      internalID: 1962156026320571342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_182
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 390
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb8644ca60fb3da0800000000000000
+      internalID: -5963908940171932748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_183
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 343
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f69222915b86b40800000000000000
+      internalID: 5433792069974454123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_184
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 318
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85862010d51eabb0800000000000000
+      internalID: -4922973359301032564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_185
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 354
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546b18efe45eae740800000000000000
+      internalID: 5182206448683300421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_186
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 271
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a6343c86fe81be0800000000000000
+      internalID: -1506190842123818434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_187
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 268
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77693cb5430251fa0800000000000000
+      internalID: -5830718733311306121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_188
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 235
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1fa299af11e9dd0800000000000000
+      internalID: -2477522976997969465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_189
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 207
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6eddcec308bc5a0800000000000000
+      internalID: -6499960638018820388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_190
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 210
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dd53f84cfb24040800000000000000
+      internalID: 4630474217827458312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: constellation b no lines_191
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 218
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c799976fb319cb520800000000000000
+      internalID: 2719207961749199228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      constellation b no lines_0: -7783301022130180070
+      constellation b no lines_1: 3113092960627727220
+      constellation b no lines_10: 4485461106121402962
+      constellation b no lines_100: -5481665167834853126
+      constellation b no lines_101: 4808625306079573280
+      constellation b no lines_102: 3071384823417685249
+      constellation b no lines_103: -6314897603103151733
+      constellation b no lines_104: -5244213298296346991
+      constellation b no lines_105: -1275778078911611719
+      constellation b no lines_106: 7676022186415909840
+      constellation b no lines_107: 6992143404216173816
+      constellation b no lines_108: 5473557530270997294
+      constellation b no lines_109: 3883273958007727478
+      constellation b no lines_11: 7183971074104639431
+      constellation b no lines_110: -7587128498943033600
+      constellation b no lines_111: 7805274748715489675
+      constellation b no lines_112: 2004655867280010743
+      constellation b no lines_113: -7515666262664346826
+      constellation b no lines_114: -3206386638326722405
+      constellation b no lines_115: -2332463373757590704
+      constellation b no lines_116: 8177621262159304769
+      constellation b no lines_117: -6951378000544439104
+      constellation b no lines_118: 4675512450472365063
+      constellation b no lines_119: 688602237811120892
+      constellation b no lines_12: -5033495524354443424
+      constellation b no lines_120: 434334186037717671
+      constellation b no lines_121: 7372676333705096719
+      constellation b no lines_122: 4700915014410229183
+      constellation b no lines_123: 8306041828577877790
+      constellation b no lines_124: -6005934024797039981
+      constellation b no lines_125: 1748407702027166012
+      constellation b no lines_126: 2252724051119229002
+      constellation b no lines_127: -6374892735560876897
+      constellation b no lines_128: -5057588206436626345
+      constellation b no lines_129: -3274295461717495718
+      constellation b no lines_13: -7422014841072181218
+      constellation b no lines_130: -3938776463282652139
+      constellation b no lines_131: 9127347475183556558
+      constellation b no lines_132: -5536958091512989337
+      constellation b no lines_133: 117847249387304173
+      constellation b no lines_134: 5938829290767471740
+      constellation b no lines_135: 7394630480294329750
+      constellation b no lines_136: -4295999657012788892
+      constellation b no lines_137: 1122603536238459211
+      constellation b no lines_138: 2355848493773199686
+      constellation b no lines_139: -9100157558370478207
+      constellation b no lines_14: 6742255359609083646
+      constellation b no lines_140: 5776448865686184853
+      constellation b no lines_141: -6857583873700711384
+      constellation b no lines_142: -663156222042189587
+      constellation b no lines_143: 8623267424756600246
+      constellation b no lines_144: 3874346007066045127
+      constellation b no lines_145: 2468888531553276122
+      constellation b no lines_146: 4320739262447338955
+      constellation b no lines_147: -588232595535725911
+      constellation b no lines_148: -2398180633378703419
+      constellation b no lines_149: 3678158919253409403
+      constellation b no lines_15: 2824840148344813149
+      constellation b no lines_150: 3745988565699190359
+      constellation b no lines_151: -103251463279603176
+      constellation b no lines_152: -2603935009251290332
+      constellation b no lines_153: 1910921337945425557
+      constellation b no lines_154: 7561191721456632469
+      constellation b no lines_155: 3830223237300293274
+      constellation b no lines_156: 7981247464926139183
+      constellation b no lines_157: -860282923407239082
+      constellation b no lines_158: -9173941187164258666
+      constellation b no lines_159: -7520712587199735685
+      constellation b no lines_16: -4329942255222463126
+      constellation b no lines_160: -6549942714885232476
+      constellation b no lines_161: -7691512006713695973
+      constellation b no lines_162: 8097333643648108738
+      constellation b no lines_163: 3917385103916852190
+      constellation b no lines_164: 6740628522424786817
+      constellation b no lines_165: 8860306896333292648
+      constellation b no lines_166: -2568371654129361829
+      constellation b no lines_167: 3928471975882034894
+      constellation b no lines_168: 174666879876890264
+      constellation b no lines_169: -386515611906427385
+      constellation b no lines_17: -9121413438950979016
+      constellation b no lines_170: -4782783186234740241
+      constellation b no lines_171: 6844026996453341711
+      constellation b no lines_172: 1946255926703834374
+      constellation b no lines_173: -1954373275451519735
+      constellation b no lines_174: 5247164778122599266
+      constellation b no lines_175: 8813907422297617199
+      constellation b no lines_176: -1655354460692298382
+      constellation b no lines_177: 1288220905798480277
+      constellation b no lines_178: 303831478280433451
+      constellation b no lines_179: -2763977663446281629
+      constellation b no lines_18: 5360948181000174809
+      constellation b no lines_180: -2659780087481634246
+      constellation b no lines_181: 1962156026320571342
+      constellation b no lines_182: -5963908940171932748
+      constellation b no lines_183: 5433792069974454123
+      constellation b no lines_184: -4922973359301032564
+      constellation b no lines_185: 5182206448683300421
+      constellation b no lines_186: -1506190842123818434
+      constellation b no lines_187: -5830718733311306121
+      constellation b no lines_188: -2477522976997969465
+      constellation b no lines_189: -6499960638018820388
+      constellation b no lines_19: -805730509624218052
+      constellation b no lines_190: 4630474217827458312
+      constellation b no lines_191: 2719207961749199228
+      constellation b no lines_2: 3725550747010966880
+      constellation b no lines_20: 973625744345803291
+      constellation b no lines_21: 7293545168041967934
+      constellation b no lines_22: -4658901704331781873
+      constellation b no lines_23: 8099760459634835236
+      constellation b no lines_24: -6598362798250347885
+      constellation b no lines_25: 6168084944419344870
+      constellation b no lines_26: 8808329025924375920
+      constellation b no lines_27: 5422577201496529078
+      constellation b no lines_28: -5676596215441025144
+      constellation b no lines_29: 6474027890383407338
+      constellation b no lines_3: 3469250946758826229
+      constellation b no lines_30: -5708798979989190800
+      constellation b no lines_31: 1881139016444371812
+      constellation b no lines_32: -261982001039655638
+      constellation b no lines_33: -1490545576997407183
+      constellation b no lines_34: 6071715952122274149
+      constellation b no lines_35: -6756156211310771818
+      constellation b no lines_36: 5405339531917901115
+      constellation b no lines_37: 5903856255286723687
+      constellation b no lines_38: -350315349096659279
+      constellation b no lines_39: 7282084622816385112
+      constellation b no lines_4: -4651657750015277917
+      constellation b no lines_40: -1725555622140149331
+      constellation b no lines_41: 2706721760708208985
+      constellation b no lines_42: 5805818864624526169
+      constellation b no lines_43: 3540233540480391996
+      constellation b no lines_44: -3357584087998094733
+      constellation b no lines_45: 939250415476202955
+      constellation b no lines_46: 8777788439089048452
+      constellation b no lines_47: 6454537127273273052
+      constellation b no lines_48: 3147307516695877793
+      constellation b no lines_49: 7696953752409166631
+      constellation b no lines_5: -4514031243435371236
+      constellation b no lines_50: 5402551723031400206
+      constellation b no lines_51: -7236613721906452935
+      constellation b no lines_52: 2776241183873785646
+      constellation b no lines_53: 3807994629448044232
+      constellation b no lines_54: 3968118851817435969
+      constellation b no lines_55: 4003638777945444548
+      constellation b no lines_56: -533293924940047217
+      constellation b no lines_57: 4845158944362162027
+      constellation b no lines_58: 544240731478432429
+      constellation b no lines_59: 7388951182375730371
+      constellation b no lines_6: 3526911417318101910
+      constellation b no lines_60: -3770348730214033673
+      constellation b no lines_61: -6172068877456110864
+      constellation b no lines_62: -1979071487172809526
+      constellation b no lines_63: -7821683288452795744
+      constellation b no lines_64: 1076516272538145078
+      constellation b no lines_65: 8006229341930127183
+      constellation b no lines_66: 3844372432728909388
+      constellation b no lines_67: 8786803749409951968
+      constellation b no lines_68: 212221003689073191
+      constellation b no lines_69: -3310055239281864166
+      constellation b no lines_7: 6925533192599701368
+      constellation b no lines_70: 6667681412889260228
+      constellation b no lines_71: 147401520867763803
+      constellation b no lines_72: -3853311970376179649
+      constellation b no lines_73: -2732380593959350222
+      constellation b no lines_74: 8687071307327664359
+      constellation b no lines_75: -5520361415425674926
+      constellation b no lines_76: 3958401454560608978
+      constellation b no lines_77: 8227218332723268915
+      constellation b no lines_78: 3879218711532641528
+      constellation b no lines_79: 2754103299464612443
+      constellation b no lines_8: 1125533898581696398
+      constellation b no lines_80: 4182068767693734224
+      constellation b no lines_81: -1497248498376737494
+      constellation b no lines_82: 3667198164129212883
+      constellation b no lines_83: 1789086942096801543
+      constellation b no lines_84: -7284643386101396618
+      constellation b no lines_85: -8978112408600379547
+      constellation b no lines_86: -8630166184760821468
+      constellation b no lines_87: -3530985042504307644
+      constellation b no lines_88: 5215327973657146395
+      constellation b no lines_89: -357039920079071750
+      constellation b no lines_9: 7901640014218587026
+      constellation b no lines_90: -3519084577031873586
+      constellation b no lines_91: 2180085454795305965
+      constellation b no lines_92: -2623455595678357330
+      constellation b no lines_93: 2392134257782416022
+      constellation b no lines_94: -5118939411873785837
+      constellation b no lines_95: -1398748716008203086
+      constellation b no lines_96: 3359838831137184665
+      constellation b no lines_97: 362775440680007314
+      constellation b no lines_98: 4711724391734481154
+      constellation b no lines_99: 1040392212347268849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
