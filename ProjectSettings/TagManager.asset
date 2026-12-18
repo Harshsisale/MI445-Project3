@@ -15,7 +15,7 @@ TagManager:
   - Diego
   - 
   - Player
-  - 
+  - PlayerBarrier
   - 
   - 
   - 
@@ -59,6 +59,9 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 897947069
+    locked: 0
+  - name: blockage
+    uniqueID: 1224451925
     locked: 0
   m_RenderingLayers:
   - Default
