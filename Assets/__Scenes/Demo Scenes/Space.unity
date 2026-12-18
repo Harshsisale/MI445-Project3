@@ -4045,7 +4045,7 @@ GameObject:
   - component: {fileID: 1061166666}
   - component: {fileID: 1061166665}
   m_Layer: 0
-  m_Name: NewPlanet
+  m_Name: TuliPlanet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4115,14 +4115,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 169ae10238192c344a3f249406b96028, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceInteractable
-  journalEntry: {fileID: 11400000, guid: 0f12f1a4e4de0d341929df9c8b706b07, type: 2}
+  journalEntry: {fileID: 11400000, guid: 67ad887d69a2a5e4bb1b3ef4f03056c0, type: 2}
   interactionCollider: {fileID: 1061166665}
   interactionDistance: 2
   message: You can't land here.
-  relandMessage: I've already lit up this planet...
+  relandMessage: The Lava scares me...
   levelTransition: {fileID: 0}
-  planetLoader: {fileID: 0}
-  planetSceneName: 
+  planetLoader: {fileID: 188257592}
+  planetSceneName: Tuli_b1
   aura: {fileID: 1449309885}
   pulseSpeed: 3
   pulseSize: 5

@@ -459,6 +459,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: dc8b000a7e587b844b4e5b9388d1180a, type: 2}
   - {fileID: 11400000, guid: 553e290904f1f0c4c954fb2f6cdfe67b, type: 2}
   - {fileID: 11400000, guid: 0f12f1a4e4de0d341929df9c8b706b07, type: 2}
+  - {fileID: 11400000, guid: 67ad887d69a2a5e4bb1b3ef4f03056c0, type: 2}
   activeEntryIdx: 0
   entryImage: {fileID: 0}
   entryTitleText: {fileID: 0}
